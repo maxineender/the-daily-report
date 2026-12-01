@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Többügynökös kódolás, adatkontroll és multimédiás skill-csomagok viszik a napot — LocalAgent Digest</title>
+  <meta name="description" content="Ma inkább a workflow-réteg mozdult: hogyan osztod szét a munkát modellek között, és mennyit engedsz be nekik.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-01</div>
+          <h1 class="article-title">Többügynökös kódolás, adatkontroll és multimédiás skill-csomagok viszik a napot</h1>
+          <div class="article-sub">Ma inkább a workflow-réteg mozdult: hogyan osztod szét a munkát modellek között, és mennyit engedsz be nekik.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+        <div class="listen-bar" data-audio="../assets/audio/2026-12-01.mp3">
+          <button class="listen-play" type="button" aria-label="Cikk felolvasasa">
+            <svg class="listen-icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+            <svg class="listen-icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+          </button>
+          <div class="listen-body">
+            <div class="listen-label">Meghallgatom</div>
+            <div class="listen-progress"><div class="listen-progress-fill"></div></div>
+          </div>
+          <div class="listen-time">--:--</div>
+          <button class="listen-speed" type="button" aria-label="Lejatszasi sebesseg">1x</button>
+          <audio class="listen-audio" preload="metadata" src="../assets/audio/2026-12-01.mp3"></audio>
+        </div>
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/placeholder-1.jpg" alt="Többügynökös kódolás, adatkontroll és multimédiás skill-csomagok viszik a napot" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Szervusz, ma főleg az látszik, hogy az ügynökök körüli infrastruktúra kezd kézzelfoghatóbb lenni. A Google Antigravity új többügynökös eszközöket tett középre. A mai tételeket az köti össze, hogy nem új benchmarkról szólnak, hanem arról, hogyan lesz egy modellből ténylegesen használható munkafolyamat a saját gépeden, több appon és több forráson át.</p>
+<h2>Antigravity: Orchestrator, /swarm és Remote Agents került egy helyre</h2>
+<p>A Google friss posztja szerint az Antigravity most már kifejezetten többügynökös szoftverfejlesztési munkákra tolja előtérbe az új eszközeit: az Orchestrator, a `/swarm` és a Remote Agents funkciókat. A leírás alapján ezek több lépéses kódolási, tesztelési és repók közötti feladatokat osztanak szét Gemini 4 modellek között, az Antigravity desktop appban, CLI-ben és IDE-bővítményekben is. A cikkből az is kiderül, hogy a csapat belül kombinálja a Neon, Hydrogen és Carbon modelleket ugyanazon feladaton belül, vagyis a modellválasztás egyre kevésbé kézi döntés, inkább workflow-szintű routing.</p>
+<blockquote><p>Ha Antigravityt használsz, most érdemes külön kipróbálni ugyanazt a feladatot sima modellel és Orchestratorral. A leírás alapján a planner és executor szerepe szétválik, ezért hosszabb, több repo-s melóknál kevesebb kézi újrapromptolás jöhet ki belőle, mint egyetlen chattel.</p></blockquote>
+<p>Forrás: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/">Google Blog / How agents are reshaping software engineering</a></p>
+<h2>Qwen-Audio 3.1 Live: teljes duplex beszédmodell jött háttér-ügynökkel</h2>
+<p>A Futurepedia összefoglalója szerint az Alibaba Qwen csapata kiadta a Qwen-Audio 3.1 Live modellt, amely egyszerre tud hallgatni, beszélni és feladatot futtatni. A leírás szerint az architektúra két részre van bontva: egy előtérben futó hangmodell kezeli a beszélgetést és a turn-takinget, míg egy háttérmodell vagy a saját ügynököd intézi az érvelést és a tool callokat. A közölt ár 0,00071 USD másodpercenként, ami nagyjából 2,56 USD óránkénti audióköltséget jelent.</p>
+<p class="price-line">Ár: 0,00071 USD / másodperc audió</p>
+<blockquote><p>Ha voice loopot építesz, ez a felosztás jó minta lehet akkor is, ha nem Qwent használsz: külön folyamatba érdemes tenni a beszéd-forduló kezelést és a lassabb eszközhívásokat. Így kevésbé fog széttörni a beszélgetés, amikor a háttérben böngészés vagy kód fut.</p></blockquote>
+<p>Forrás: <a href="https://x.com/futurepedia_io/status/2127595711520977064">@futurepedia_io</a></p>
+<h2>Google új kapcsolója: a Search, Maps és Shopping jövőbeli aktivitását külön ki lehet venni a generatív tréningből</h2>
+<p>A Google bejelentette, hogy a Search Services History mellett új, részletesebb vezérlő érkezik: a felhasználó bekapcsolva hagyhatja az előzményeket, de külön letilthatja, hogy a jövőbeni Search, Maps és Shopping aktivitását generatív modellek tanítására használják. A rollout globális lesz a következő hónapokban. Ez nem ügynökfunkció, de közvetlenül érinti, mennyi személyes viselkedési adat kerülhet vissza a nagy rendszerekbe azokból a szolgáltatásokból, amelyeket sok helyi workflow is használ kiegészítőként.</p>
+<p>Forrás: <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google Blog / Search Services History controls</a></p>
+<h2>Anthropic: új oldal került ki szerver-firmware sebezhetőségről</h2>
+<p>Az Anthropic sitemapjában új kutatási URL jelent meg `server-firmware-vulnerability` címen. A teljes törzs itt nincs átadva, ezért a részletek nem ellenőrizhetők, de már az URL és a kutatási kategória is elég konkrét jelzés arra, hogy alacsonyabb szintű infrastruktúra-biztonsági témát publikáltak, nem csak modellviselkedési anyagot. Mivel ez új URL, és nem egy korábbi incidens újracímezése, érdemes figyelni rá, ha a következő napokban kikerül a teljes anyag.</p>
+<p>Forrás: <a href="https://www.anthropic.com/research/server-firmware-vulnerability">Anthropic / server-firmware-vulnerability</a></p>
+<h2>Scenario Skills: egy nagy skill-csomag egy helyre húzza a kép, videó, audió és 3D workflow-kat</h2>
+<p>Az `emmanuel<em>2m` által linkelt Scenario Skills repó lényegében kész skill-gyűjteményt ad agentekhez, amelyek a Scenario MCP-n keresztül képet, videót, audiót, textúrát, skyboxot, 3D assetet és egyedi modelleket kezelnek. A README alapján nem csak egy-egy prompt van benne, hanem konkrét, modellválasztó és költés előtti árazást is figyelő skillkészlet, plusz külön expert-tool családok Blenderhez, Mayához, ZBrushhoz, Unrealhöz és Unityhez. Ez azért érdekes, mert a multimédiás agent-workflow eddig sokszor szétesett külön scriptre, külön pluginra és külön emberi kézi lépésekre.</p>
+<p>Forrás: <a href="https://x.com/emmanuel_2m/status/2127440449388609897">@emmanuel_2m</a></p>
+<h2>Claude-ba költöztetett memória: rryssf adott hozzá kétlépcsős receptet</h2>
+<p>rryssf egy elég konkrét módszert írt le arra, hogyan lehet a ChatGPT-ben tárolt memóriát Claude-ba áthozni. A folyamat két körből áll: először ChatGPT-ből ki kell kérni a rólad eltárolt listát, majd ezt tisztítani kell, és Claude-ba beillesztve memóriaként felvenni; ezután négy kérdéssel érdemes visszatesztelni, mi maradt meg. A poszt külön kiemeli, hogy egészségügyi, pénzügyi, családi és ügyféladatokat érdemes kiszedni az exportból, mielőtt átkerülne.</p>
+<blockquote><p>Ha több modell közt váltasz, ez gyorsabb lehet, mint minden új környezetben külön system promptot és profilfájlt építeni. A hasznos rész itt a visszatesztelés: tónus, aktuális projektek, eszközök és tiltó szabályok alapján hamar kiderül, mi nem ment át jól.</p></blockquote>
+<p>Forrás: <a href="https://x.com/rryssf/status/2127543456503632288">@rryssf</a></p>
+<h2>Videós workflow: a 3JS-es előviz és az olcsó blokkos referencia kezd szabvánnyá válni</h2>
+<p>Dan Keeft friss videója nem új modellbejelentés, hanem egy nagyon konkrét gyártási recept: a jelenetet előbb 3JS-ben rakja össze Claude-dal, több nézőponttal és egyszerűsített blokkszerű referenciákkal, majd ezt adja át Seedance 2.5-nek. A videó egyik fontos állítása, hogy a túl részletes 3JS vagy Blender referencia rontja a végeredményt, ezért érdemes inkább durvább blockoutot adni; a másik, hogy 30 másodperces jelenet helyett szegmensenként jobb renderelni. Emellett 480p-ben indít, és csak a jó take-eket húzza feljebb.</p>
+<blockquote><p>Ha AI-videót gyártasz ügynökkel, az itt hasznos fogás az, hogy a referencia ne legyen túl kész. A túl részletes previz nem kapaszkodó, hanem korlát lehet a videómodellnek, ezért először blokkolt geometriával és rövid szakaszokkal érdemes dolgozni.</p></blockquote>
+<p>Forrás: <a href="https://youtu.be/OBZT227BVUU">YouTube / How I Use Seedance 2.5 &amp; Claude Fable 5.2 For AI Filmmaking</a></p>
+<h2>DAW + AI: egy forkolt Ableton MCP-nél konkrét loop-visszaolvasási hiba jött elő</h2>
+<p>Az `l50/ableton-mcp-extended` körül most nem új funkció a lényeg, hanem egy konkrét megbízhatósági gond: az issue szerint a `set</em>arrangement_loop` a beállítás után azonnal visszaolvassa a loop állapotát, miközben az Ableton ezt aszinkron alkalmazza, ezért régi értéket adhat vissza. Ez kis hibának tűnik, de az ilyen MCP-s vezérlésnél pont ezekből lesz a félrement állapotgép, amikor az ügynök azt hiszi, hogy a DAW már átvette a módosítást. Mivel a repo fork, ez arra is emlékeztet, hogy a zenei MCP-réteg még erősen közösségi, nem stabil platform.</p>
+<p>Forrás: <a href="https://github.com/l50/ableton-mcp-extended/issues/13">GitHub / set_arrangement_loop reports the previous loop state</a></p>
+<h2>RepoCheck</h2>
+<p><strong><a href="https://github.com/scenario-labs/skills">scenario-labs/skills</a></strong> - A README szerint ez egy nagy skill-gyűjtemény agentekhez, amely a Scenario MCP szerveren át képeket, videót, audiót, textúrákat, skyboxokat, 3D asseteket és egyedi tréningezett modelleket kezel, emellett külön expert skillcsaládokat ad a gépeden telepített DCC és játékmotor eszközökhöz, például Blenderhez, Mayához, Unrealhöz és Unityhez. A telepítés `npx skills add` paranccsal történik, és a lista alapján sok külön skillre van bontva a workflow, a storyboards-tól a video editingen át a consistency és quality gate lépésekig. MIT licencű, tehát szabadabban használható; 2026-08-12-én jött létre, az utolsó push 2026-11-30, és 4346 csillagnál jár. Nem fork. Gyakorlatban akkor hasznos, ha nem egyetlen médiamodellt akarsz meghívni, hanem ismételhető, ügynök által végigvihető kreatív pipeline-t építesz.</p>
+<p><strong><a href="https://github.com/l50/ableton-mcp-extended">l50/ableton-mcp-extended</a></strong> - A README alapján ez egy MCP-szerver, amely természetes nyelvi utasításokat fordít le közvetlen Ableton Live műveletekre, tehát AI asszisztensekből vezérelheted a sessiont. A projekt MIT licencű, 2026-09-13-án jött létre, utoljára 2026-11-30-án pusholták, és jelenleg 0 csillagos. Fork, mégpedig az `uisato/ableton-mcp-extended` repóból. A README demója szerint MIDI klipeket, effekteket és külső hangeszközöket is bevonhat egy beszélgetésből induló workflow-ba. Gyakorlatban jó kísérletezésre és prototípusra, de a mostani loop-visszaolvasási hiba is mutatja, hogy állapotérzékeny feladatnál még nem érdemes vakon rábízni a sessiont.</p>
+<h2>PulseCheck: mi megy most az X-en és a Redditen</h2>
+<p>A mai válogatásban az látszik, hogy a helyben futtatott ügynökök köré egyszerre épül olcsóbb infrastruktúra, memóriakezelés és egyre komolyabb multimodális workflow.</p>
+<p><strong>@AravSrinivas</strong> -- A Perplexity jövő heti Computer skillje videóval magyaráz majd mérnöki fogalmakat, ami helyi ügynökös munkánál jó minta arra, hogyan lehet a kutatást és a vizuális magyarázatot egy lépésbe húzni.<br>Forrás: <a href="https://x.com/AravSrinivas/status/2127105289426202915">@AravSrinivas</a></p>
+<p><strong>@AravSrinivas</strong> -- Egy böngészőben futó arena shooter készült multi-agent módban, ahol az alügynökök shaderkódot és effektet építettek, ez pedig kézzelfogható példa arra, hogy több ügynök összehangolva már nem csak szöveget, hanem játszható vizuális tartalmat is összerak.<br>Forrás: <a href="https://x.com/AravSrinivas/status/2127435993674641499">@AravSrinivas</a></p>
+<p><strong>@AIHighlight</strong> -- Egy nyílt forrású réteg Claude Code-ot, Codexet és más kódoló ügynököket köt össze 61 szolgáltatóval és sok ingyenes tokennel, ami a saját gépes agentic setup költségét tudja érdemben lejjebb vinni.<br>Forrás: <a href="https://x.com/AIHighlight/status/2127369729929093215">@AIHighlight</a></p>
+<p><strong>@rryssf</strong> -- Egy rövid eszköztérképen össze lett szedve, melyik memóriás vagy jegyzeteszköz mire való, köztük helyben futtatható gráfos memória is, ami hasznos kapaszkodó, ha az ügynöködnek tartós kontextust akarsz adni.<br>Forrás: <a href="https://x.com/rryssf/status/2127442489883951179">@rryssf</a></p>
+<p><strong>@chetaslua</strong> -- Az újabb modelleknél már az ad jobb videós eredményt, ha a modellt renderelő vagy szimulációs feladatként vezeted végig, nem sima generálásként, ami közvetlen promptolási tanulság kép és videó workflow-hoz.<br>Forrás: <a href="https://x.com/chetaslua/status/2127054490423767175">@chetaslua</a></p>
+<p><strong>r/ClaudeAI</strong> -- Egy népszerű szálban konkrét helyi workflow-k jönnek elő: pár nap alatt összerakott raktárkezelő szerver, riportokkal és 3D nézettel, ami jól mutatja, hogy a modellek már belső üzemi eszközök gyors felhúzására is mennek. (635 pont, 497 komment)<br>Forrás: <a href="https://www.reddit.com/r/ClaudeAI/comments/1y7o9gy/whats_something_claude_can_do_that_you_didnt_even/">r/ClaudeAI</a></p>
+<p><strong>r/LocalLLaMA</strong> -- Az Inkling-2-Mini-3D-Coder kevesebb tokenből épít jobb 3D jeleneteket, ami annak érdekes, aki helyi modellen akar Three.js vagy más jelenetgenerálós láncot futtatni kisebb költséggel. (654 pont, 97 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y82vb1/inkling2mini3dcoder_better_3d_scenes_with_up_to/">r/LocalLLaMA</a></p>
+<p><strong>r/LocalLLaMA</strong> -- A Looped Qwen3.8-27B azt mutatja, hogy fagyasztott nyílt modellen is lehet mélységet utólag ráépíteni, ami a helyi futtatásnál érdekes irány: több gondolkodási kapacitás modellcsere nélkül. (578 pont, 113 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/">r/LocalLLaMA</a></p>
+<p><strong>r/ClaudeAI</strong> -- Az Anthropic hathetes csúszásáról szóló thread azért fontos, mert a kommentekből is látszik: a felhasználók már nem csak nyers képességet, hanem használható biztonságot és alacsonyabb visszautasítási zajt várnak a következő modellektől. (1281 pont, 297 komment)<br>Forrás: <a href="https://www.reddit.com/r/ClaudeAI/comments/1y99f6i/anthropic_delays_its_next_ai_model_by_six_weeks/">r/ClaudeAI</a></p>
+<p><strong>r/ClaudeAI</strong> -- Egy mérnökhallgatói beszámoló szerint a modell tutor szerepben működött jól, ami a saját gépes használatnál is releváns: nem csak kódírásra, hanem lépésenkénti magyarázó ügynöknek is érdemes beállítani. (655 pont, 91 komment)<br>Forrás: <a href="https://www.reddit.com/r/ClaudeAI/comments/1y8r4en/claude_helped_me_get_a_40_in_my_last_semester_of/">r/ClaudeAI</a></p>
+<h2>Mélymerülés</h2>
+<p>Ma hosszabb írás is készült: <strong>Mit jelent a többügynökös Antigravity a saját kódolós workflow-dnak?</strong>. A fontos váltás nem egy új modell neve, hanem hogy a planner, executor és tester szerepe kezd külön folyamat lenni.</p>
+<p><a href="https://mxndr.com/the-daily-report/reports/2026-12-01-deepdive.html">Elolvasom</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-01";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>
