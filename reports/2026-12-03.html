@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hang, támadó ügynökök és egy új titkosítási irány vitte a napot — LocalAgent Digest</title>
+  <meta name="description" content="A mai erős tételek mind ugyanoda mutatnak: gyorsul az agentes réteg, de közben a határok és a védelmek is kezdenek konkretizálódni.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-03</div>
+          <h1 class="article-title">Hang, támadó ügynökök és egy új titkosítási irány vitte a napot</h1>
+          <div class="article-sub">A mai erős tételek mind ugyanoda mutatnak: gyorsul az agentes réteg, de közben a határok és a védelmek is kezdenek konkretizálódni.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+        <div class="listen-bar" data-audio="../assets/audio/2026-12-03.mp3">
+          <button class="listen-play" type="button" aria-label="Cikk felolvasasa">
+            <svg class="listen-icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+            <svg class="listen-icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+          </button>
+          <div class="listen-body">
+            <div class="listen-label">Meghallgatom</div>
+            <div class="listen-progress"><div class="listen-progress-fill"></div></div>
+          </div>
+          <div class="listen-time">--:--</div>
+          <button class="listen-speed" type="button" aria-label="Lejatszasi sebesseg">1x</button>
+          <audio class="listen-audio" preload="metadata" src="../assets/audio/2026-12-03.mp3"></audio>
+        </div>
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/placeholder-1.jpg" alt="Hang, támadó ügynökök és egy új titkosítási irány vitte a napot" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Jó reggelt. A nap fő híre: megérkezett a Gemini 4 Live, jóval gyorsabb valós idejű hanggal.</p>
+<p>A mai anyagban sok minden a valós idejű használat körül forog: beszéd, fordítás, proaktív multimodalitás, és az is, hogyan néz ki, amikor egy autonóm támadó-ügynök tényleg nekimegy egy szolgáltatásnak. Emellett van egy fontos jogi-technikai jelzés is arról, merre tolja az ipar a kriptográfiai átállást.</p>
+<h2>Gemini 4 Live: gyorsabb duplex hang, 70+ nyelves fordítás és proaktív videó</h2>
+<p>A Google bejelentette a Gemini 4 Live és Gemini 4 Live Translate modelleket. A blog szerint a rendszer gyorsabb valós idejű hangos interakciót ad, élő beszéd-beszéd fordítással 70-nél több nyelven, 2000-nél több hanggal, és proaktív videós figyeléssel. A frissítés már megjelent a Gemini appban, a Google Translate-ben, a Google AI Studio-ban, és a cég szerint a december 10-én érkező szemüveges hardverükben is használni fogják.</p>
+<blockquote><p>Ha hangos ügynököt drótozol össze, itt most nem csak a válaszidő számít: a Google külön említi a proaktív videót és az élő fordítást is. Ez azt jelenti, hogy érdemes szétválasztani a pipeline-ban a sima turn-based beszélgetést a folyamatos szenzoros figyeléstől, mert az utóbbihoz más költség- és hibakezelés kell majd.</p></blockquote>
+<p>Forrás: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Google Blog / Introducing Gemini 4 Live and Gemini 4 Live Translate</a></p>
+<h2>Perplexity: két hétig támadta egy autonóm ügynök, csúcsban 48 ezer kéréssel 13 perc alatt</h2>
+<p>Arav Srinivas szerint egy támadó autonóm AI-ügynököt futtatott a Perplexity ellen október végén és november elején, kifejezetten Amazon Bedrock hitelesítő adatok megszerzésére. A poszt szerint a támadás két hétig tartott, és a csúcsidőszakban nagyjából 48 ezer kérést küldött 13 perc alatt. A cég külön technikai leírást és indikátorokat is közzétett a saját blogján.</p>
+<blockquote><p>Ez az a pont, ahol a "rate limit majd megfogja" már kevés. Ha van böngészős vagy tool-using ügynököd publikus végpontokkal, érdemes külön mérni a rövid idő alatt felpörgő, eszközorientált kérésmintákat, nem csak IP vagy token alapon. A Perplexity példája alapján a hitelesítő adatokhoz vezető útvonalakat külön riasztási osztályba tenném.</p></blockquote>
+<p>Forrás: <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">Perplexity Blog / How Perplexity defended against an autonomous AI attacker</a></p>
+<h2>Közös iparági nyilatkozat sürgeti a poszt-kvantum kriptográfiára váltást</h2>
+<p>Az Anthropic közzétett egy közös nyilatkozatot, amelyhez az Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI és Oracle is csatlakozott. A szöveg az amerikai kormány NIST-alapú poszt-kvantum kriptográfiai átállási iránymutatását támogatja, és a migráció gyorsítását sürgeti. A friss URL ma jelent meg az OpenAI sitemapjában is, de a részletes, olvasható szöveg az Anthropic-posztban érhető el.</p>
+<blockquote><p>Ez rövid távon nem modelhhír, hanem infrastruktúra-hír. Ha a saját ügynököd távoli memóriát, secrets store-t vagy API-hidakat használ, akkor a kulcsforgatási és tanúsítványcserés függőségeket érdemes most listázni. A későbbi kapkodás mindig a legrosszabbkor jön, jellemzően akkor, amikor már egyébként is verziót kellene váltani.</p></blockquote>
+<p>Forrás: <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Anthropic / Joint statement on post-quantum cryptography</a></p>
+<h2>Google kirakott 14 konkrét Gemini 4-es builder példát, köztük mikrojátékokat és 3D jeleneteket</h2>
+<p>A Google egy külön válogatásban mutatott 14 projektet, amelyeket a Gemini 4 Carbon, Hydrogen és Neon modellekkel építettek. A példák között interaktív 3D Earth, fizikás szimulációk, játszható mikro-játékok és adatvizualizációs eszközök szerepelnek. A poszt nem új modellbejelentés, inkább arról ad képet, melyik Gemini 4 variánst milyen feladattípusra próbálják ráültetni a gyakorlatban.</p>
+<p>Forrás: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/">Google Blog / See what 14 builders are making with Gemini 4 models</a></p>
+<h2>Hugging Face őszi open source állapotjelentése: 3,29 millió publikus modell a Hubon</h2>
+<p>Thom Wolf egy interaktív vizualizációval együtt tette közzé a Hugging Face State of Open Source Fall 2026 riportját. A poszt szerint a Hubon 3,29 millió publikus modell van, és a "hub-galaxy" nézetben azt is lehet böngészni, melyik modell miből lett finomhangolva. Ez nem egyetlen új eszköz, inkább egy erős helyzetkép arról, mennyire széttöredezett és egyben újrahasznosító lett a nyílt modell-ökoszisztéma.</p>
+<p>Forrás: <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">Hugging Face Blog / State of Open Source Fall 2026</a></p>
+<h2>MAGI-2 tovább jön fel mint olcsó videós koncepciómotor, de a Seedance marad a végső renderre</h2>
+<p>Egy friss összehasonlító videó szerint a MAGI-2 1080p videónál 0,08 USD/másodperc körül dolgozik, míg a Seedance 2.5 ugyanott 0,56 USD/másodperc körül. A tesztelő több jelenettípuson ment végig, és arra jutott, hogy a Seedance továbbra is jobb minőségű és gyorsabb sok feladatnál, de a MAGI-2 elég jó ahhoz, hogy olcsó elővizhez, ötleteléshez és első körös kliens-prezentációhoz leváltsa a drágább modellt.</p>
+<blockquote><p>Ha videós ügynököt vagy promptláncot raksz össze, ez jó hely egy kétlépcsős renderstratégiához: olcsó modell az első 5-10 változathoz, drágább csak a kiválasztott shotokra. Ezzel nem csak pénzt fogsz, hanem kevesebb lesz az a kísértés is, hogy túl korán túlrendereld a még mozgó briefet.</p></blockquote>
+<p>Forrás: <a href="https://youtu.be/EXelr2nagZ0">YouTube / Can an 0.08$/sec AI Video Generator Beat Seedance 2.5?</a></p>
+<h2>Claude Code + 3D animáció: a böngészős jelenetgenerálás külön workflow-vá érik</h2>
+<p>A zapiwala friss videója azt mutatja, hogy Claude Code-dal és böngészős 3D eszközökkel hogyan lehet Blender nélkül animációs jeleneteket összerakni. Maga a videó inkább workflow-bemutató, de jól látszik belőle egy visszatérő minta: a kódoló modell nem csak HTML-es demókat vagy játékokat gyárt, hanem egyre gyakrabban teljes webes 3D jelenetpipeline-t.</p>
+<p>Forrás: <a href="https://youtu.be/Az8drrcyrSw">YouTube / Claude Code + 3D Animation: Unlimited &amp; Free (No Blender)</a></p>
+<h2>RepoCheck</h2>
+<p><strong><a href="https://github.com/Repzei/7amai">Repzei/7amai</a></strong> - A README alapján ez egy dán AI-hírprojekt prototípusa: egy ütemezett Claude Code cloud-rutin írja a kiadásokat a `.agent/INSTRUCTIONS.md` szerint, minden szám egy `<em>posts/` bejegyzésként kerül a repóba, majd a GitHub Pages Jekyllből épít oldalt, archívumot és `feed.xml`-t. A levélküldés külön `.agent/send-mail.mjs` szkripttel megy Resenden keresztül, a kulcs cloud secretként van megadva, a címzési adatok pedig környezeti változókban. A repónál nincs megadva licenc, ami gyakorlatban azt jelenti, hogy alapértelmezés szerint nem szabadon felhasználható. A repó 2026-10-08-án jött létre, utoljára 2026-12-03-án pusholták, jelenleg 0 csillaga van, és nem fork. Hasznos mintának jó lehet arra, hogyan lehet egy ügynökkel tartalomgyártó pipeline-t összedrótozni, de újrahasznosításra a licenchézag miatt nem jó alap.</p>
+<h2>PulseCheck: mi megy most az X-en és a Redditen</h2>
+<p>Ma két erős szál látszik: egyrészt egyre több a helyi gépre szabható agentes workflow, másrészt a kép és videó körül jönnek azok a modellek, amelyeket az emberek tényleg be akarnak kötni a saját stackjükbe.</p>
+<p><strong>@rryssf</strong> -- Egy rövid gyűjtésben 10 azonnal összerakható "mini agyat" mutat, ami jó kiindulás annak, aki nem általános chatbotot, hanem külön feladatra kötött helyi ügynököket akar építeni.<br>Forrás: <a href="https://x.com/rryssf/status/2128220113224769759">@rryssf</a></p>
+<p><strong>@AIHighlight</strong> -- A SenseNova U1 Pro képszerkesztésben és képgenerálásban is feljött a ranglistákon, ami arra utal, hogy a GPT Image mellé kezd kialakulni egy komoly alternatíva azoknak, akik vizuális workflow-ba keresnek új modellt.<br>Forrás: <a href="https://x.com/AIHighlight/status/2127376548470644748">@AIHighlight</a></p>
+<p><strong>@emmanuel</em>2m</strong> -- A Scenario Creative MCP-vel fél óra alatt rakott össze egy komplett látványanyagot, ami jól mutatja, hogy az MCP-alapú kreatív láncok már nem csak demók, hanem használható generatív munkafolyamatok.<br>Forrás: <a href="https://x.com/emmanuel_2m/status/2128224179895828600">@emmanuel_2m</a></p>
+<p><strong>@chetaslua</strong> -- Sonnetet Three.js mellé kötve olyan böngészős játékjelenetet rakott össze, ami azt mutatja, hogy a kóddal vezérelt vizuális generálás egyre közelebb kerül a tényleges prototípusgyártáshoz.<br>Forrás: <a href="https://x.com/chetaslua/status/2128064917626642811">@chetaslua</a></p>
+<p><strong>@itsPaulAi</strong> -- A Huawei rendszerbe épített telefonos ügynöke azért érdekes, mert a több appon átívelő feladatvégzés már nem külön appként, hanem operációs rendszer szinten jelenik meg, ami jó előkép a saját agentes interfészekhez is.<br>Forrás: <a href="https://x.com/itsPaulAi/status/2128188567205847236">@itsPaulAi</a></p>
+<p><strong>r/singularity</strong> -- A CellGemma nyílt modell gyógyszerhatásra adott sejtválaszokat próbál előrejelezni, ami nem klasszikus helyi agent hír, de jól mutatja, hogy az open modellek között egyre több a speciális, valódi kutatási célra használható darab. (1458 pont, 161 komment)<br>Forrás: <a href="https://www.reddit.com/r/singularity/comments/1ya9by9/google_deepmind_releases_cellgemma_a_new_open/">r/singularity</a></p>
+<p><strong>r/LocalLLaMA</strong> -- A BEN3 háttéreltávolító modell azért érdekes, mert egy konkrét vizuális részfeladatra ad új SOTA-jelöltet, amit könnyű beilleszteni helyi képes pipeline-okba és ComfyUI környéki munkákba. (1088 pont, 121 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ya5r2v/ben3_state_of_the_art_mit_background_removal_model/">r/LocalLLaMA</a></p>
+<p><strong>r/LocalLLM</strong> -- Az Amazon Ergo nyílt súlyos, hosszú kontextusú és ügynökös feladatokra pozicionált modellként került elő, még ha a 2,2 TB-os méret miatt ez inkább szerveres, mint átlagos otthoni vasra való opció. (828 pont, 339 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLM/comments/1yaawxq/amazon_releases_ergo_open_weights_11t_moe_55b/">r/LocalLLM</a></p>
+<p><strong>r/StableDiffusion</strong> -- A MiniMax H3 + ComfyUI poszt azért pörgött fel, mert konkrét helyi képes workflow-ként mutatja meg, mire elég ma egy jól összerakott generatív stack, és hol jön elő rögtön a VRAM-korlát. (719 pont, 54 komment)<br>Forrás: <a href="https://www.reddit.com/r/StableDiffusion/comments/1yar967/the_incredible_local_ai_minimax_h3_comfyui/">r/StableDiffusion</a></p>
+<p><strong>r/StableDiffusion</strong> -- A MiniMax H3 image-to-video körüli kommentekből az látszik, hogy a közösség most azokat a videós pipeline-okat keresi, amelyek ComfyUI-ban is vállalható minőséget adnak, nem csak zárt webappban. (574 pont, 177 komment)<br>Forrás: <a href="https://www.reddit.com/r/StableDiffusion/comments/1y9s6ad/minimax_h3_image_to_video_is_kinda_insane_imo/">r/StableDiffusion</a></p>
+<h2>Mélymerülés</h2>
+<p>Ma hosszabb írás is készült: <strong>Mit jelent a Gemini 4 Live a saját hangos ügynöködnek?</strong>. A gyorsabb válaszidő önmagában kevés, a fontosabb váltás az, hogy a hang, a fordítás és a folyamatos multimodális figyelés kezd egyetlen termékrétegbe összeérni.</p>
+<p><a href="https://mxndr.com/the-daily-report/reports/2026-12-03-deepdive.html">Elolvasom</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-03";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>
