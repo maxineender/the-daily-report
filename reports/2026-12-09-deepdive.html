@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mit változtat a Nano Banana 3 a saját ügynökös képes munkafolyamatokon? — LocalAgent Digest</title>
+  <meta name="description" content="A fontos újdonság nem az, hogy még szebb képet rajzol, hanem hogy jobb szerkeszthető köztesteket ad.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-09</div>
+          <h1 class="article-title">Mit változtat a Nano Banana 3 a saját ügynökös képes munkafolyamatokon?</h1>
+          <div class="article-sub">A fontos újdonság nem az, hogy még szebb képet rajzol, hanem hogy jobb szerkeszthető köztesteket ad.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/deepdive-cover.jpg" alt="Mit változtat a Nano Banana 3 a saját ügynökös képes munkafolyamatokon?" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Az elmúlt hónapokban a képgenerálásról szóló bejelentések nagy része ugyanarra a kérdésre próbált válaszolni: mennyire szép az első kép. A 2026 végi gyakorlatban viszont egyre kevésbé ez a szűk keresztmetszet. Aki a saját gépén futtat ügynököt, az ritkán egyetlen kész képet akar. Inkább egy hosszabb láncot épít: ötletelésből moodboard, abból asset, abból webes grafika, videós previz, UI-mockup vagy vektoros kiindulóanyag lesz.</p>
+<p>Ebben a láncban a lapos PNG mindig rossz köztes formátum volt. Szép lehet, de nehéz vele tovább dolgozni. A keddi Google-bejelentésekben ezért nem az az igazán érdekes, hogy megjött a Nano Banana 3, hanem az, hogy a modell köré olyan szerkesztő és exporteszközök kerültek, amelyek jobban illenek egy ügynökös munkafolyamathoz.</p>
+<p>Forrás: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google Blog / Nano Banana 3</a>  <br>Forrás: <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Google Blog / Bringing Nano Banana 3 to Google Flow</a>  <br>Forrás: <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">Google Blog / Introducing Nano Banana 3 and a fresh new image experience in Gemini</a></p>
+<h2>A rétegbontás a valódi újdonság</h2>
+<p>A Google leírása szerint a Nano Banana 3 egyik kulcsképessége, hogy egy képet háttérre, objektumokra és szövegre tud bontani, majd ezeket külön szerkeszthető rétegekként kezelni. Emellett tud transzparens hátteret, pontos színkontrollt, szövegkezelést és bizonyos felületeken szerkeszthető SVG-kimenetet is.</p>
+<p>Ez azért fontos, mert egy ügynök tipikusan nem végállapotokat szeret, hanem manipulálható részeket. Ha egy képből külön megkapod a hátteret, a kivágott tárgyat és a szövegréteget, akkor hirtelen sokkal egyszerűbb lesz:</p>
+<ul><li>több változatot gyártani ugyanabból a kreatívból,</li><li>a szöveget külön nyelvre cserélni,</li><li>az objektumot más kompozícióba áttenni,</li><li>a képet webes vagy videós pipeline-ba bekötni,</li><li>vagy egyetlen elem színét, helyét, méretét átírni a többi újragenerálása nélkül.</li></ul>
+<p>A Flow oldalán ezt még jobban alátámasztja, hogy külön image editor és nyolc dedikált Flow Tool is jön mellé, köztük layer decompositionnel és clean vector SVG extractionnel.</p>
+<p>Forrás: <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/">Google Blog / Bringing Nano Banana 3 to Google Flow</a></p>
+<blockquote><p>Ha most is agenttel gyártasz social asseteket vagy UI-vázlatokat, a promptot érdemes kétlépcsősre bontani: először kérj tiszta, jól szétválasztható elemeket, utána csak a szükséges réteget módosítsd. Ezzel kevesebb újragenerálás kell, és kisebb az esélye, hogy egy apró szövegcserénél szétesik a teljes kompozíció.</p></blockquote>
+<h2>Miért számít ez jobban, mint a puszta képminőség?</h2>
+<p>A képi minőség versenyében már régóta a szélső esetek dominálnak: bőrrészlet, fény, árnyék, tipográfia, konzisztencia. Ezek fontosak, de a napi használatban sokszor nem ez dönti el, hogy egy modell bekerül-e a saját workflow-ba.</p>
+<p>A gyakorlati kérdés inkább ez: vissza tudsz-e kapni olyan köztestet, amit másik eszköz is megért?</p>
+<p>A Google erre most több irányból válaszol:</p>
+<ul><li>a Gemini appban új galéria és egyéni stílusmentés van,</li><li>a Search-ben feltöltött képet is lehet célzottan szerkeszteni,</li><li>a Flow-ban külön editor és dedikált toolok vannak,</li><li>a Notebook pedig már képregényt csinál jegyzetből.</li></ul>
+<p>Ez együtt arra utal, hogy a képmodellt nem önálló csodadoboznak kezelik, hanem olyan motornak, amely több különböző felület alatt ugyanazt a szerkeszthető nyersanyagot termeli.</p>
+<p>Forrás: <a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">Google Blog / Create and edit images in Search with Nano Banana 3</a>  <br>Forrás: <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/comic/">Google Blog / Create comics with Gemini Notebook</a>  <br>Forrás: <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/">Google Blog / Introducing Nano Banana 3 and a fresh new image experience in Gemini</a></p>
+<h2>Hol lehet ez igazán hasznos a saját gépen futó láncokban?</h2>
+<p>Nem feltétlen ott, ahol a Google szeretné eladni, vagyis a kész kreatívok gyártásában. Hanem ott, ahol a modell egy nagyobb folyamat egyik állomása.</p>
+<h3>1. Webes assetgyártás
+Ha az ügynök landing page-hez, dokumentációhoz vagy appfelülethez készít illusztrációkat, az SVG- vagy rétegelt kimenet sokkal értékesebb, mint egy kész raszteres kép. A színkódok pontos beállítása és a szövegrétegek külön kezelése itt rögtön számít.</h3>
+<h3>2. Videós előkészítés
+Storyboardnál, previznél vagy motion designnál nagy előny, ha egy karakter, tárgy vagy felirat külön rétegen van. Ilyenkor nem kell minden változatot nulláról kirendereltetni.</h3>
+<h3>3. Dokumentumból vizuális magyarázat
+A Notebook képregényfunkciója elsőre játékos, de valójában érdekes irány: strukturált jegyzetből szekvenciális vizuál lesz. Ez egy ügynöknél jól jöhet belső explainerhez, oktatási anyaghoz vagy gyors prototípushoz.</h3>
+<h2>Mi a korlát?</h2>
+<p>Az, hogy ezek többsége felületi szolgáltatásként érkezik, nem nyers modellfájlként. Vagyis aki teljesen helyben akar mindent futtatni, annak ez nem kész válasz. A másik korlát, hogy a Google most egyszerre több felületen szórja szét ugyanazt a képességet: Gemini, Search, Flow, Notebook, Google Pics. Ez kényelmes végfelhasználói szinten, de automatizálhatóság szempontjából még kérdés, hogy melyik felület lesz a legjobban integrálható.</p>
+<p>A fontos tanulság mégis az, hogy a piac kezd kifelé jönni a "rajzol még szebbet" fázisból. A hasznosabb irány az, amikor a modell jobb átmeneti formátumokat termel.</p>
+<h2>Mire érdemes most figyelni?</h2>
+<p>Három dologra.</p>
+<p>Először: ahol lehet, ne végképet kérj, hanem szerkeszthető nyersanyagot. Ha a rendszer tud réteget, maszkot, SVG-t vagy transzparens kimenetet, az több későbbi lépést megspórol.</p>
+<p>Másodszor: próbáld a képes modellt nem a pipeline végére, hanem közepére tenni. A legjobb haszna nem ott lesz, hogy kiad egy kész posztert, hanem hogy jobb bemenetet ad a következő eszköznek.</p>
+<p>Harmadszor: figyeld, mikor válik ugyanez API-szinten is rendesen elérhetővé. A saját ügynöködnek az számít majd igazán, ha a rétegbontás, az objektumszintű szerkesztés és az export nem csak kattintható felület, hanem stabilan hívható lépés.</p>
+<p>A Nano Banana 3 ettől még nem old meg mindent. De egy fontos váltást jól jelez: a képgenerálás értéke egyre kevésbé az első render, és egyre inkább az, hogy mit lehet a képpel utána kezdeni.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-09-deepdive";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>
