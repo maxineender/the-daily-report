@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogkörök, fájlküszöbök és videós kerülőutak — LocalAgent Digest</title>
+  <meta name="description" content="Ma több jel is ugyanabba az irányba mutat: az ügynökök egyre többet tudnak, de egyre több a köréjük húzott korlát és workflow-trükk is.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-14</div>
+          <h1 class="article-title">Jogkörök, fájlküszöbök és videós kerülőutak</h1>
+          <div class="article-sub">Ma több jel is ugyanabba az irányba mutat: az ügynökök egyre többet tudnak, de egyre több a köréjük húzott korlát és workflow-trükk is.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+        <div class="listen-bar" data-audio="../assets/audio/2026-12-14.mp3">
+          <button class="listen-play" type="button" aria-label="Cikk felolvasasa">
+            <svg class="listen-icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+            <svg class="listen-icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+          </button>
+          <div class="listen-body">
+            <div class="listen-label">Meghallgatom</div>
+            <div class="listen-progress"><div class="listen-progress-fill"></div></div>
+          </div>
+          <div class="listen-time">--:--</div>
+          <button class="listen-speed" type="button" aria-label="Lejatszasi sebesseg">1x</button>
+          <audio class="listen-audio" preload="metadata" src="../assets/audio/2026-12-14.mp3"></audio>
+        </div>
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/placeholder-1.jpg" alt="Jogkörök, fájlküszöbök és videós kerülőutak" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Jó reggelt. Az egyik mai fő szál: egy friss teszt szerint a GPT-6.3 Astra kódauditnál túl korán is blokkolhat. Emellett ma több olyan tétel jött, ami ugyanarról szól más oldalról: mit engedsz az ügynöknek, mit tud helyben összerakni, és hol kezdődik a gyártói kerítés.</p>
+<h2>Claude Duet 150 országban megnyílt a fizetős csomagoknak</h2>
+<p>Az Anthropic proaktív asszisztense, a Claude Duet most már minden fizetős iOS és Android csomagban elérhető 150 országban. A Superhuman összefoglalója szerint az Opus 5.5-re épül, több mint 15 000 eszközhöz tud kapcsolódni, alacsonyabb szintű feladatokat önállóan elvisz, a kritikus lépéseknél pedig jóváhagyást kér. A Duet külön appban fut, de az Anthropic saját eszközeivel össze tud dolgozni.</p>
+<p>Forrás: <a href="https://www.superhuman.ai/p/anthropic-s-proactive-agent-gets-a-broader-rollout">Superhuman / Anthropic's proactive agent gets a broader rollout</a></p>
+<h2>GPT-6.3 Astra kódauditnál már a fájlolvasás előtt is leállhat</h2>
+<p>Egy fejlesztői tesztet összefoglaló poszt szerint a GPT-6.3 Astra egy 105 hibás benchmarkon 64,7 pontot ért el 27,16 dolláros költséggel, de ugyanaz a modell egy saját repóra kért read-only biztonsági auditot azonnal visszautasított, még mielőtt egyetlen fájlt is elolvasott volna. A poszt szerint ugyanezt a munkát Astra 6.2, Gemini 4 Neon, Opus 5.5 és Fable 5.2 korábban elvégezte. Az OpenAI launch anyaga is külön megjegyzi, hogy a kiberbiztonsági védelmek néha a legitim munkát is túl gyakran blokkolhatják.</p>
+<blockquote><p>Ha auditworkflow-t építesz Astra köré, érdemes külön szétválasztani a "repo feltérképezése" és a "sebezhetőség-keresés" promptot. A leírt eset alapján már a vulnerability framing is elég lehet a korai blokkoláshoz, míg egy először csak fájllistázó, tesztfuttató vagy architektúrát összefoglaló lépés még átmehet.</p></blockquote>
+<p>Forrás: <a href="https://x.com/rryssf/status/2132235037437522000">@rryssf</a></p>
+<h2>Perplexityn 24 óra alatt 100 milliárd token fölé ment az Astra-forgalom</h2>
+<p>Arav Srinivas szerint a GPT-6.3 Astra valamivel több mint 24 óra alatt átlépte a 100 milliárd külső felhasználási tokent a Perplexityn, és gyorsan nő azok száma is, akik kifejezetten ezt választják a modellválasztóban. Ez nem új modellhír, hanem egy korai használati jel: van olyan felület, ahol az emberek nem csak kipróbálják, hanem tényleg ráállnak.</p>
+<p>Forrás: <a href="https://x.com/AravSrinivas/status/2131988660384076176">@AravSrinivas</a></p>
+<h2>Midjourney V9 élő előnézetet és 4K upscale-et kapott</h2>
+<p>A Superhuman szerint a Midjourney V9 most már gépelés közben élő képelőnézetet ad, tud 4K felskálázást, és van benne egy "thinking mode" a részletesebb promptokhoz. A lap ezt a heti képgenerálós hullám részeként emeli ki Nano Banana 3 és Ideogram 4.6 Dev mellett. A lényeg itt nem csak a modellminőség, hanem az interaktívabb promptolás: kevesebb vak kör, gyorsabb iteráció.</p>
+<p>Forrás: <a href="https://www.superhuman.ai/p/anthropic-s-proactive-agent-gets-a-broader-rollout">Superhuman / Anthropic's proactive agent gets a broader rollout</a></p>
+<h2>NVIDIA új neurális cloth-szimulátora otthoni GPU-n is tanítható</h2>
+<p>A Two Minute Papers friss videója egy olyan NVIDIA-s munkát mutat be, ahol a neurális rész nem az egész fizikai szimulációt cseréli le, hanem csak az optimalizációs frissítési lépést gyorsítja. A bemutató szerint a rendszer több mint 20 fps körül fut, kezeli a többrétegű ruházatot, a plasticitást, a szakadást és törést is, a betanítás pedig egy előző generációs fogyasztói GPU-n 98 perc alatt lefutott. A videó azt is kiemeli, hogy a súlyok és a forráskód szabadon elérhetők, és napokon belül készült hozzá WebGPU-port, Blender add-on, Apple Silicon és mobil AR port is.</p>
+<p>Forrás: <a href="https://youtu.be/BsfkD3cw1fU">YouTube / NVIDIA's AI Just Made Game Physics Insanely Fast</a></p>
+<h2>Google és Samsung Gemini-szemüvege 395 dollárról indult</h2>
+<p>A Rundown részletesebb cikke szerint a Google és a Samsung december 10-én elindította a Gemini-s okosszemüveget az Egyesült Államokban. A Warby Parker modellek 395 dollárról, a Gentle Monster változatok 449 és 489 dollár között indulnak. Minden modellben 12 MP kamera, két hangszóró és négy mikrofon van, a Samsung szerint vegyes használat mellett akár 9 órás üzemidővel. A gyakorlati korlát viszont fontosabb: a funkciók a párosított telefonra támaszkodnak, és csak meghatározott Pixel, Galaxy és iPhone konfigurációkkal működnek.</p>
+<p class="price-line">Ár: 395 USD-tól</p>
+<p>Forrás: <a href="https://www.therundown.ai/news/google-gemini-glasses-warby-parker-launch">The Rundown / Google’s Gemini glasses take on Meta with Warby Parker frames</a></p>
+<h2>Dots már változott lastmoddal, de ez önmagában még nem hír</h2>
+<p>Az OpenAI sitemapban friss lastmodot kapott a Dots szélesebb körű rolloutjáról szóló oldal. Mivel az alapbejelentést már megírtuk, és a mostani anyag nem ad egyértelmű új nyilvános funkciót, árazást vagy lezárt rolloutmérföldkövet, ebből ma még nem lett külön hír. Viszont érdemes figyelni: ha a page edit mögött új csatlakozó appok, országlista vagy konkrét korlátváltozás jelenik meg, az már valódi folytatás lesz.</p>
+<p>Forrás: <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">OpenAI sitemap-diff / bringing-dots-to-more-people-in-chatgpt</a></p>
+<h2>RepoCheck</h2>
+<p><strong><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></strong> - A megadott tények alapján az elmúlt 3 napban öt érdemi commit ment a repóba: javították a shell comment és line-continuation parse-olást bash word boundary szerint, a Vertex régióformátum validálását és a workspace `.env` betöltést, a background PID parsingot nem numerikus soroknál, a symlinkelt agent markdown fájlok felismerését, valamint egy `InvalidStream` és hook-terminated turn hibát, ami átcsúszott a `checkNextSpeaker` logikába. A RepoCheck tényblokk itt nem ad meg licencet, létrehozási dátumot, utolsó push dátumot, csillagszámot vagy fork státuszt, ezért ezekről csak annyi mondható ki, hogy ebben az anyagban nem szerepelnek. A felsorolt commitok alapján most főleg stabilitási és környezetkezelési finomítások zajlanak, nem új nagy funkciók. Gyakorlatban ez annak jó jel, aki napi használatban AGENTS.md-re, `.env`-re és hosszabb CLI-folyamatokra támaszkodik, de a repó egészségi állapotáról a hiányzó metaadatok miatt itt nem kapunk teljes képet.</p>
+<h2>PulseCheck: mi megy most az X-en és a Redditen</h2>
+<p>A mai válogatásban az látszik a legjobban, hogy a modellek körüli figyelem egyre inkább a hosszabb ideig futó ügynöki munka, a natív multimodalitás és a kódból épített médiafeladatok felé tolódik.</p>
+<p><strong>@sama</strong> -- Egy rövid demóval azt mutatja, hogy a mostani modellek már fizikai jelenségekhez közeli vizuális szimulációt is össze tudnak rakni, ami helyi agentes workflow-ban prototípusok, oktatási anyagok vagy generált jelenetek gyors tesztelésére érdekes.<br>Forrás: <a href="https://x.com/sama/status/2131570395572842785">@sama</a></p>
+<p><strong>@AravSrinivas</strong> -- Egy teljes időutazás-jelenetet mutatott be úgy, hogy az egész kódból épült fel, Astra 6.3 alügynökökkel, shaderírással és saját WebGL renderrel: ez jó példa arra, hogy a multimodális agent nem csak szöveget ír, hanem komplett generatív pipeline-t is vezényel.<br>Forrás: <a href="https://x.com/AravSrinivas/status/2131810313263882598">@AravSrinivas</a></p>
+<p><strong>@futurepedia<em>io</strong> -- Összehasonlító poszt arról, hogy ugyanazokra a motion graphics feladatokra Claude, Gemini és ChatGPT mit tud csak promptból, letöltött assetek nélkül: annak hasznos, aki helyben futó vagy vegyes setupban modelleket választ videós és animációs munkára.<br>Forrás: <a href="https://x.com/futurepedia_io/status/2131217514999005569">@futurepedia_io</a></p>
+<p><strong>@Thom</em>Wolf</strong> -- Azt emeli ki, hogy a reasoning egyre kevésbé a hosszú szöveges gondolatmenetre, inkább a modell belső állapotára támaszkodik: ez helyi használatnál azért fontos, mert a jövőbeli modellek másképp skálázódhatnak tokenben, késleltetésben és megfigyelhetőségben.<br>Forrás: <a href="https://x.com/Thom_Wolf/status/2131329946765201627">@Thom_Wolf</a></p>
+<p><strong>@ai<em>bites</strong> -- A JanusWorldről szóló összefoglaló egy olyan videós world modelt mutat be, amely ugyanazzal a mechanikával jegyzi meg a korábbi jeleneteket, amellyel generál is: ez a hosszabb távú, memóriás agentes szimulációk és videós környezetek felé mutat.<br>Forrás: <a href="https://x.com/ai_bites/status/2131336479481741604">@ai_bites</a></p>
+<p><strong>r/singularity</strong> -- Egy sokat upvote-olt poszt szerint GPT 6.3 Astra részben kitakart kézmozdulatokból is kitalálta, mit gépel a felhasználó: ez jól mutatja, hogy a natív videóértés már adatvédelmi és képernyőfigyelési szempontból is új határokat feszeget. (3325 pont, 324 komment)<br>Forrás: <a href="https://www.reddit.com/r/singularity/comments/1yjf9oq/gpt_63_astra_figures_out_what_the_user_was_typing/">r/singularity</a></p>
+<p><strong>r/singularity</strong> -- A Sagrada Família 144 éves építését újraalkotó filmes timelapse azért pörgött fel, mert erős példa arra, mennyire használható lett a modell történeti, vizuális és szerkesztési feladatok összefűzésére egyetlen generált videóban. (2098 pont, 210 komment)<br>Forrás: <a href="https://www.reddit.com/r/singularity/comments/1yjrtp1/gpt_63_astra_recreates_a_historically_accurate/">r/singularity</a></p>
+<p><strong>r/ClaudeAI</strong> -- Egy felhasználó Winamp 2.95-szerű natív Mac appot épített Claude Code-dal, régi skin- és plugintámogatással: ez kézzelfogható példa arra, hogy agentes kódolással már nem csak demók, hanem használható desktop appok is összerakhatók. (1376 pont, 177 komment)<br>Forrás: <a href="https://www.reddit.com/r/ClaudeAI/comments/1yjauwe/i_built_winamp_295_for_the_mac_with_claude_code/">r/ClaudeAI</a></p>
+<p><strong>r/LocalLLaMA</strong> -- Az OpenFace kezdeményezés körüli vita arról szól, lehet-e tartós, közösségi archívumot építeni nyílt modellekhez: aki saját gépen futtat modelleket, annak ez közvetlenül a hozzáférésről, tükrözésről és eltűnő súlyok pótlásáról szól. (887 pont, 135 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/">r/LocalLLaMA</a></p>
+<p><strong>r/google</em>antigravity</strong> -- A Gemini 4 Neon kernel logos posztja inkább vicces formában, de jól mutatja, mennyire figyelik a felhasználók a reasoning nyomait és a véletlenül kilógó belső tageket, ami fejlesztői szempontból debugolhatósági és bizalmi kérdés is. (1863 pont, 111 komment)<br>Forrás: <a href="https://www.reddit.com/r/google_antigravity/comments/1yji8jr/gemini_4_neon_got_so_hyped_debugging_a_kernel_log/">r/google_antigravity</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-14";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>
