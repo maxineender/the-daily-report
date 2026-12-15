@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Közös memória, háttérben futó hangügynök és pár csendesebb, de fontos új jel — LocalAgent Digest</title>
+  <meta name="description" content="A mai válogatásban több olyan tétel van, ami nem új modellt mutat, hanem azt, hogyan kezdenek összeérni az ügynökök, a memória és a tényleges munkafolyamatok.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-15</div>
+          <h1 class="article-title">Közös memória, háttérben futó hangügynök és pár csendesebb, de fontos új jel</h1>
+          <div class="article-sub">A mai válogatásban több olyan tétel van, ami nem új modellt mutat, hanem azt, hogyan kezdenek összeérni az ügynökök, a memória és a tényleges munkafolyamatok.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+        <div class="listen-bar" data-audio="../assets/audio/2026-12-15.mp3">
+          <button class="listen-play" type="button" aria-label="Cikk felolvasasa">
+            <svg class="listen-icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+            <svg class="listen-icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+          </button>
+          <div class="listen-body">
+            <div class="listen-label">Meghallgatom</div>
+            <div class="listen-progress"><div class="listen-progress-fill"></div></div>
+          </div>
+          <div class="listen-time">--:--</div>
+          <button class="listen-speed" type="button" aria-label="Lejatszasi sebesseg">1x</button>
+          <audio class="listen-audio" preload="metadata" src="../assets/audio/2026-12-15.mp3"></audio>
+        </div>
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/placeholder-1.jpg" alt="Közös memória, háttérben futó hangügynök és pár csendesebb, de fontos új jel" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Szia, itt a mai adag.</p>
+<p>Az AWS kiadta a NeptuneMemoryt, egy közös hosszú távú memóriát több kódügynök közé.</p>
+<p>A mai anyagot leginkább az köti össze, hogy több helyen már nem az a kérdés, melyik modell okosabb, hanem az, hogyan marad meg a kontextus, hogyan fut tovább a munka, és mennyire lehet ugyanazt a rendszert több eszköz között szétszedés nélkül használni.</p>
+<h2>AWS NeptuneMemory egy gráfba teszi több ügynök közös emlékezetét</h2>
+<p>Az AWS december 10-én kiadta a NeptuneMemoryt, egy nyílt forrású memóriaréteget, amely MCP szerverként közös hosszú távú memóriát ad olyan eszközöknek, mint a Claude Code, Codex, Cursor és Kiro. A lényeg nem egy új chatfelület, hanem az, hogy a külön eszközök ne külön CLAUDE.md, AGENTS.md és egyéb projektfájlokból próbálják újraépíteni ugyanazt a kontextust, hanem ugyanabba a gráfba írjanak és onnan olvassanak. A poszt szerint ez az emlékezet a saját AWS-fiókban marad, így nem egy újabb külső SaaS-memóriáról van szó.</p>
+<blockquote><p>Ha több ügynököt váltogatsz ugyanazon a repón, ez pont az a helyzet, ahol érdemes különválasztani a projektfájlok szerepét és a tartós emlékezetét. Az AGENTS.md maradhat irányelvnek, a visszatérő döntéseket, workaroundokat és repo-specifikus tanulságokat pedig jobb egy közös memóriaszerverre tolni, különben minden kliens másolatot gyárt ugyanarról.</p></blockquote>
+<p>Forrás: <a href="https://x.com/rryssf/status/2132453343117337067">@rryssf</a></p>
+<h2>Gemini Live már a hívás után is dolgozik a háttérben</h2>
+<p>A Google frissítette a Gemini Live-ot: most már több lépéses feladatokat is végig tud vinni párhuzamosan, Google-appokon keresztül, akkor is, ha leteszed a telefont vagy lezárod a képernyőt. A blogpéldák szerint lehet kameraképből táblázatot szervezni, képernyőmegosztásból járatot keresni, útvonalat kérni, és a rendszer értesítést küld, ha végzett. A cég azt is írja, hogy az elmúlt hat hónapban megduplázódott a napi Live-használat, és a hangos válaszok több mint 30 százalékkal gyorsabbak lettek.</p>
+<blockquote><p>Ez azért érdekes, mert a háttérben továbbfutó hangos feladatkezelés ugyanazt az elvárást kezdi normává tenni mobilon is, amit terminálos ügynököknél már megszoktunk: a beszélgetés nem egyenlő a végrehajtással. Ha ilyen irányba építesz saját voice agentet, külön állapotkezeléssel számolj, ne a hívás-élettartamhoz kösd a munkamenetet.</p></blockquote>
+<p>Forrás: <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/">Google Blog / The biggest upgrade to Gemini Live yet</a></p>
+<h2>Gemini app: külön Agent fülön jött meg az egybefűzött appos ügyintézés</h2>
+<p>A Gemini appban elindult az új Agent fül az Egyesült Államokban, Kanadában, Ausztráliában és Dél-Koreában. A Google leírása szerint ez egy folyamatos beszélgetésben kezeli a napi ügyeket: naptárt szervez, Gmail-válaszokat vázol, árakat hasonlít össze a weben, és akár fel is hív üzleteket információért. A hangsúly itt is az, hogy a feladatok nem külön promptokban élnek, hanem egy összefüggő szálban, ahol az inbox, a naptár és a webes lépések ugyanannak a munkának a részei.</p>
+<p>Forrás: <a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Google Blog / Meet the new Gemini agent, built to stay steps ahead</a></p>
+<h2>Anthropic új jogi oldalt tett ki linked identity témában</h2>
+<p>Az Anthropic sitemapjában új URL-ként megjelent a `legal/linked-identity-terms` oldal december 14-i lastmoddal. A törzs itt nincs megadva, ezért a részletek még nem ellenőrizhetők, de maga az új oldalnév elég konkrét ahhoz, hogy jelezze: külön feltételeket készítenek olyan használati módra, ahol valamilyen összekapcsolt személyazonosság vagy fiókazonosság szerepet kap. Ez különösen akkor érdekes, amikor egyre több ügynök kap apphozzáférést, fizetési jóváhagyást vagy proaktív feladatvégzést.</p>
+<blockquote><p>Ilyenkor érdemes figyelni, hogy egy connector vagy app-integráció bevezet-e személyhez kötött használati feltételeket. Ha egy munkafolyamatot több fiók között osztasz meg, a technikai működésen túl a hozzáférési modell is változhat.</p></blockquote>
+<p>Forrás: <a href="https://www.anthropic.com/legal/linked-identity-terms">Anthropic sitemap-diff / linked-identity-terms</a></p>
+<h2>OpenAI RSS-ben megjelent a Skydive, de a részletek még zártak</h2>
+<p>Az OpenAI RSS-feedjébe bekerült a `Meet Skydive` oldal, és Sam Altman külön posztban is azt írta, hogy a Skydive nagyon gyors, és jó esetben szupererő-érzést ad. A nyers anyagból a törzsszöveg nem tölthető le az openai.com botvédelme miatt, ezért itt csak annyi áll biztosan, hogy új, külön néven bejelentett OpenAI-termékről vagy módról van szó, és hogy december 14-én publikálták. Mivel a részletek hiányoznak, ezt még inkább jelzőtételként érdemes kezelni, nem kész termékleírásként.</p>
+<p>Forrás: <a href="https://openai.com/index/meet-skydive">OpenAI RSS / Meet Skydive</a></p>
+<h2>OpenAI új esszét tett ki a humán érthetőség megőrzéséről</h2>
+<p>Szintén új OpenAI URL a `preserving-human-understanding`, amely december 15-i lastmoddal került be a sitemapba és az RSS-be. A teljes szöveg itt sem elérhető a mostani anyagban, de a cím elég világosan arra utal, hogy a cég a fejlettebb rendszerek mellett a humán ellenőrizhetőség és értelmezhetőség problémáját emeli ki. Ez közvetlenül kapcsolódik ahhoz, hogy egyre több rendszer dolgozik huzamosabb ideig, összetett állapottal és részben önálló eszközhasználattal.</p>
+<p>Forrás: <a href="https://openai.com/index/preserving-human-understanding">OpenAI RSS / Preserving human understanding in the age of superintelligence</a></p>
+<h2>DAW + AI: a Kumi egyetlen terminálos ügynökből több DAW-ra nőtt, de még erősen barkácsterület</h2>
+<p>A Kumi repó leírása szerint már Ableton Live, REAPER és Renoise mellé kínál ugyanazt a működést: beolvassa a projektet, módosítja, visszahallgatja az eredményt, és chates előzményben listázza a lépéseit undo-val együtt. A last30days sweepből látszik, hogy a Live 11-es telepítésnél konkrét importproblémák vannak a Remote Script körül, és a hibajegyben Python 3.7 inkompatibilitásokra mutatnak rá. Ez nem általános trendhír, hanem egy józan emlékeztető arra, hogy a DAW-ügynökök még nagyon erősen verzió- és hostfüggők.</p>
+<blockquote><p>Ha ilyesmit próbálsz, külön tesztkörnyezetben érdemes felrakni, nem a napi projekt-setupodra. A Live 11 és Live 12 közti különbség itt nem apróság: ugyanaz az MCP-híd települhet látszólag rendben, majd a Control Surface importnál elhasalhat.</p></blockquote>
+<p>Forrás: <a href="https://github.com/user1303836/kumi/issues/1346">user1303836/kumi issue #1346</a></p>
+<h2>RepoCheck</h2>
+<p><strong><a href="https://github.com/SAILResearch/awesome-ai-leaderboard">SAILResearch/awesome-ai-leaderboard</a></strong> - Ez a repó egy kurált gyűjtemény AI-s leaderboardokról, értékelési eszközökről és kapcsolódó szervezetekről, vagyis nem modellt futtat és nem API-t ad, hanem hivatkozásokat és kategorizált forráslistát tart karban. A README alapján az aktívan karbantartott leaderboardokat gyűjti össze, survey-háttérrel és közösségi PR-folyamattal. Licenc nincs megadva, ami azt jelenti, hogy alapértelmezés szerint nem szabadon újrafelhasználható. A repó 2024-05-04-én jött létre, 2026-12-14-én volt az utolsó push, 386 csillagnál és 95 forknál jár. Gyakorlatban jó kiindulópont, ha benchmarkforrásokat akarsz egy helyről átnézni, de nem eszköz és nem adatcsomag.</p>
+<p><strong><a href="https://github.com/user1303836/kumi">user1303836/kumi</a></strong> - A README szerint a Kumi egy általános célú, terminálban futó AI-ügynök, amely DAW mellett dolgozik: beolvassa a projektet, módosításokat végez rajta, visszahallgatja az eredményt, és lépésről lépésre naplózza a műveleteket undo-val. Jelenleg Ableton Live, REAPER és Renoise támogatást ír, a telepítést pedig shell- vagy PowerShell-szkripttel indítja. A licenc `NOASSERTION`, vagyis itt sincs valódi szabad felhasználási engedély megadva. A repó 2026-07-25-én jött létre, 2026-12-15-én volt utoljára pusholva, 48 csillaga és 6 forkja van. Gyakorlatban izgalmas kísérleti alap, de jelen állapotában inkább tesztpad, mint stabil napi producereszköz.</p>
+<h2>PulseCheck: mi megy most az X-en és a Redditen</h2>
+<p>A mai válogatás fő szála, hogy egyszerre gyorsulnak a nagy modellek, okosodik a többmodelles ügynöki munka, és egyre látványosabb, mit lehet tiszta promptból vagy kódból kihozni helyi vagy félig helyi workflow-kban.</p>
+<p><strong>@sama</strong> -- Sam Altman szerint az Astra 6.3 már komplex szoftverrendszereket és hosszabb, unalmas munkafolyamatokat is el tud vinni, ami annak érdekes, aki nagyobb léptékű ügynökfeladatokat akar egy modellre bízni.<br>Forrás: <a href="https://x.com/sama/status/2131870791688175710">@sama</a></p>
+<p><strong>@demishassabis</strong> -- Demis Hassabis egy Neon-kísérlet kapcsán azt emeli ki, hogy a modell személyisége biztonsági kérdés lesz a többágú, többügynökös rendszerekben, vagyis nem csak a pontosságot, hanem a viselkedési stílust is érdemes tesztelni agentic láncokban.<br>Forrás: <a href="https://x.com/demishassabis/status/2132667128998174833">@demishassabis</a></p>
+<p><strong>@AravSrinivas</strong> -- A Perplexity szerint a jó modell-routing nem egyszerű szétosztás, hanem okos delegálás a drágább és olcsóbb modellek között, ami közvetlenül használható költségcsökkentésre saját ügynökös stackben.<br>Forrás: <a href="https://x.com/AravSrinivas/status/2132560336159129741">@AravSrinivas</a></p>
+<p><strong>@steipete</strong> -- Az Astra natív audio- és videóértése azt jelenti, hogy sok multimodális workflow végre kerülőutak és külön transzkripció nélkül építhető fel.<br>Forrás: <a href="https://x.com/steipete/status/2132570587646365909">@steipete</a></p>
+<p><strong>@chetaslua</strong> -- Chetaslua 16 alügynököt használt egy DeepSeek V4.1 Flash alapú videós munkához, ami jó példa arra, hogy nyíltabb modellekkel is lehet többügynökös kreatív pipeline-t összerakni.<br>Forrás: <a href="https://x.com/chetaslua/status/2132471421343527255">@chetaslua</a></p>
+<p><strong>r/LocalLLaMA</strong> -- Megjelent a DeepSeek-V4.1-Flash-1214, és a kommentek alapján különösen agentes, terminálos és kódos feladatoknál figyelik, mert jó ár-teljesítményű munkamodell lehet saját stackbe. (2195 pont, 569 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/">r/LocalLLaMA</a></p>
+<p><strong>r/LocalLLaMA</strong> -- A Qwen4-35B-A3B-Unbound v1.4 javított tool callinggal és óvatosabb végrehajtással jött ki, ami pont az a két dolog, amitől egy helyben futtatott ügynök kevésbé lesz vakon kattintó automata. (928 pont, 206 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yjxrwr/qwen435ba3bunbound_v14_is_out_improved_tool/">r/LocalLLaMA</a></p>
+<p><strong>r/ClaudeAI</strong> -- Egy felhasználó 23 órán át futtatta a Fable 5.2-t max erőfeszítéssel, ami jó valós példa arra, milyen költség-, commit- és felügyeleti kérdéseket nyitnak a hosszú ideig autonóm módon dolgozó kódügynökök. (842 pont, 245 komment)<br>Forrás: <a href="https://www.reddit.com/r/ClaudeAI/comments/1yjva6f/i_ran_fable_52_on_max_effort_for_23_hours/">r/ClaudeAI</a></p>
+<p><strong>r/ClaudeAI</strong> -- A Claude Duet naptárhozzáféréses posztja azt mutatja, hogy a személyes appokba kötött asszisztensek már nem chatdemók, hanem valódi adminisztratív ügynökök, és az emberek már a visszavonhatóságot is poénból tesztelik rajtuk. (1036 pont, 66 komment)<br>Forrás: <a href="https://www.reddit.com/r/ClaudeAI/comments/1ykzx8b/gave_claude_duet_access_to_my_calendar_before_bed/">r/ClaudeAI</a></p>
+<p><strong>r/singularity</strong> -- Az Astra 6.3-mal készült, teljesen kódból generált demók azért érdekesek, mert azt mutatják, hogy vizuális prototípushoz vagy játékötlethez egyre kevésbé kell assetcsomag, ha a modell elég jó frontendes és generatív kódban. (2146 pont, 369 komment)<br>Forrás: <a href="https://www.reddit.com/r/singularity/comments/1yjchlk/astra_63_created_these_amazing_demos_in_3_hours/">r/singularity</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-15";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>
