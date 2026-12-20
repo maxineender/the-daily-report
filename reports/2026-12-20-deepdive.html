@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A hosszú futás lett az új választóvonal az ügynököknél — LocalAgent Digest</title>
+  <meta name="description" content="A mai hírekből az látszik, hogy az igazi különbség már nem a demóban, hanem a menetidőben, a felületben és a köré rakott workflow-ban van.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-20</div>
+          <h1 class="article-title">A hosszú futás lett az új választóvonal az ügynököknél</h1>
+          <div class="article-sub">A mai hírekből az látszik, hogy az igazi különbség már nem a demóban, hanem a menetidőben, a felületben és a köré rakott workflow-ban van.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/deepdive-cover.jpg" alt="A hosszú futás lett az új választóvonal az ügynököknél" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Az elmúlt hónapokban könnyű volt azt nézni, melyik modell ír jobb kódot, melyik ért jobban a képekhez, vagy melyik ad gyorsabb első választ. A mai anyagból viszont inkább egy másik törésvonal látszik: az lesz a fontosabb, hogy melyik rendszer meddig tud egyben maradni munka közben, és milyen infrastruktúra van köré építve.</p>
+<p>Erre három nagyon különböző példa jött egyszerre: az OpenAI új live modellje, a Physical Intelligence π1 robotmodellje és az a hosszú Antigravity-workflow, ahol egy kreatív videólánc sok kis helyi eszközből áll össze.</p>
+<h2>A chatablak már kevés</h2>
+<p>Az OpenAI RSS-be egyszerre két érdekes technikai cím került be: az `Introducing GPT-Live-1.2 with full-duplex video` és a `How we built Intelligent UI in ChatGPT` oldal <a href="https://openai.com/news/rss.xml">OpenAI RSS</a>. Még ha a teljes szöveg most nem is tölthető le, a kettő együtt elég sokat mond.</p>
+<p>Az első arra utal, hogy a live rendszert már nem egyszerű hangasszisztensként kezelik, hanem olyan módként, amely natív videóval is együtt dolgozik <a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI RSS / Introducing GPT-Live-1.2 with full-duplex video</a>. A második pedig azt jelzi, hogy maga a felület külön mérnöki téma lett <a href="https://openai.com/index/how-we-built-intelligent-ui">OpenAI RSS / How we built Intelligent UI in ChatGPT</a>.</p>
+<p>Ez a kettő együtt fontosabb, mint elsőre látszik. Sok saját üzemeltetésű setup még mindig abból indul ki, hogy van egy modell, van hozzá egy terminál vagy webes chat, és erre rá lehet húzni mindent. Ez rövid feladatoknál működik. Hosszabbaknál már nem.</p>
+<p>Ahol a modell órákig vagy napokig dolgozik, ott a felület nem kozmetika. Kell állapotkezelés, kell köztes eredmény, kell megfigyelhetőség, és kell valami, ami külön kezeli a gyors és a lassú hurkot. Másképp ugyanúgy jársz, mint a korai agent setupoknál: a rendszer elindul, csinál valamit, aztán egy idő után már csak reménykedsz, hogy jó irányba tart.</p>
+<blockquote><p>Ha most is egyetlen hosszú chatbe öntöd a tervezést, a futtatást és az ellenőrzést, érdemes ezt szétválasztani. Egy külön megfigyelő szál vagy napló, egy külön végrehajtó szál, és egy rövid ellenőrző prompt sokkal stabilabb, mint egyetlen mindenes beszélgetés.</p></blockquote>
+<h2>A „jobb modell” helyett a „hosszabb feladat” lett a kérdés</h2>
+<p>A Physical Intelligence π1 cikke ezt a másik oldalról mutatja meg. A cég szerint a modell angol nyelvű utasítást kap, lépésekre bont, mozgásparanccsá alakít, és hiba esetén újrapróbálkozik <a href="https://www.therundown.ai/news/physical-intelligence-pi1-robot-model">The Rundown / Physical Intelligence unveils π1 for longer robot jobs</a>. A fontos szám nem az, hogy egyetlen lépést mennyire ügyesen csinál meg, hanem hogy a saját benchmarkjukon a task horizon 39 másodpercről 6 perc 53 másodpercre ment.</p>
+<p>Ez nagyon ismerős probléma a gépen futó szoftveres ügynököknél is. Sok rendszer már ma is képes egy lépést, egy fájlmódosítást vagy egy egyszerű webes kattintást jól megcsinálni. A törés ott jön, amikor a feladat 30 perces, 3 órás vagy többnapos. Ilyenkor derül ki, hogy a modell mennyire sodródik el, mennyire tud visszaállni hibából, és mennyire tudja újraolvasni a saját munkáját.</p>
+<p>A π1 ettől még nem lesz holnap a te robotod agya. De a mérce ugyanaz, mint nálad egy kódügynöknél vagy desktop agentnél: nem az a kérdés, hogy egyszer szépen demózik-e, hanem hogy hány egymásra épülő lépést bír el szétcsúszás nélkül.</p>
+<h2>A valódi használhatóságot gyakran a workflow adja</h2>
+<p>A harmadik fontos szál a zapiwala Antigravity-videója <a href="https://youtu.be/tzK9vMMLlCI">YouTube / How I Make 16 Styles of Viral 3D Shorts with Google Antigravity for Free</a>. Ez elsőre csak egy hosszú tutorialnak tűnhet, de valójában sokkal többet mutat: azt, hogy a gyakorlati AI-rendszerek ritkán egy modellből állnak.</p>
+<p>A videóban az egész pipeline több helyi komponensből épül fel: Node.js, Python, edge-tts, FFmpeg, Chromium, yt-dlp, plusz külön skillfájlok és GitHubról behúzott segédmodulok. A modell itt nem mindenható motor, hanem koordinátor. A tényleges munka nagy részét klasszikus szoftverek és kis specializált eszközök végzik.</p>
+<p>Ez a saját gépes agent setupoknál is kulcsgondolat. Sokszor nem az hozza a nagy ugrást, hogy új modellt választasz, hanem az, hogy a rosszul összefűzött, ad hoc láncot lecseréled egy tagolt rendszerre:</p>
+<ul><li>külön telepítés-ellenőrzés,</li><li>külön előfeldolgozás,</li><li>külön stílus- vagy feladatszabály,</li><li>külön renderelés vagy végrehajtás,</li><li>külön QA.</li></ul>
+<p>Ez a médiaoldalon most gyorsabban látszik, mert a hiba azonnal szem előtt van. De ugyanígy igaz kódra, desktop automatizálásra vagy dokumentumos munkára is.</p>
+<h2>A multimodalitás önmagában kevés</h2>
+<p>A DAW-vonalon most egy friss Astra plusz Ableton videó látszik <a href="https://youtu.be/a4yG7KvcElE">YouTube / I Connected GPT-6.3 Astra to Ableton Live</a>. Ez is jó példa arra, hogy a „hallja a zenét” és a „használható produceri partner” között még van pár lépés.</p>
+<p>A modell natív audioértése önmagában csak képesség. Ahhoz, hogy ebből munka legyen, kell egy híd a DAW felé, kell a megfelelő parancskészlet, kell visszajelzés, és kell olyan projektstruktúra, ahol a modell nem vakon matat. Ugyanez volt korábban a számítógép-használó modelleknél: képernyőt nézni még nem egyenlő azzal, hogy biztonságosan és célszerűen tudnak dolgozni.</p>
+<p>Ezért érdemes a multimodális setupokat nem egyetlen agentként, hanem két rétegben kezelni: legyen egy észlelő réteg, amely lát és hall, és egy végrehajtó réteg, amely csak jól meghatározott műveleteket kap meg.</p>
+<h2>Mit érdemes ebből ma levonni</h2>
+<p>A mai hírek alapján a következő hónapokban az fog számítani, hogy mennyire tudsz tartós, jól szétválasztott, megfigyelhető futásokat összerakni. Az a rendszer lesz használhatóbb, amelyik nem csak okos, hanem átláthatóan dolgozik.</p>
+<p>Röviden:</p>
+<ul><li>a live és multimodális modelleket kezeld külön ágnak, ne told be mindenhová ugyanazzal a prompttal,</li><li>a hosszú futásokhoz építs köztes állapotot és ellenőrzési pontokat,</li><li>a bonyolult kreatív vagy desktop láncokat bontsd szét több komponensre,</li><li>és ahol lehet, skillt, sablont vagy fix vezérlőfájlt használj, ne egyetlen óriáspromptot.</li></ul>
+<p>A modellek egyre tovább bírják. A kérdés most már inkább az, hogy a köréjük rakott rendszered bírja-e velük.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-20-deepdive";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>

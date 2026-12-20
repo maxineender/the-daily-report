@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hosszabb menetidő, több szem és egyre több kész workflow — LocalAgent Digest</title>
+  <meta name="description" content="Ma inkább az látszik, hogy melyik rendszer bír tovább dolgozni, és melyik ad már kész fogást a saját gépeden futó láncokhoz.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-20</div>
+          <h1 class="article-title">Hosszabb menetidő, több szem és egyre több kész workflow</h1>
+          <div class="article-sub">Ma inkább az látszik, hogy melyik rendszer bír tovább dolgozni, és melyik ad már kész fogást a saját gépeden futó láncokhoz.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+        <div class="listen-bar" data-audio="../assets/audio/2026-12-20.mp3">
+          <button class="listen-play" type="button" aria-label="Cikk felolvasasa">
+            <svg class="listen-icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+            <svg class="listen-icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+          </button>
+          <div class="listen-body">
+            <div class="listen-label">Meghallgatom</div>
+            <div class="listen-progress"><div class="listen-progress-fill"></div></div>
+          </div>
+          <div class="listen-time">--:--</div>
+          <button class="listen-speed" type="button" aria-label="Lejatszasi sebesseg">1x</button>
+          <audio class="listen-audio" preload="metadata" src="../assets/audio/2026-12-20.mp3"></audio>
+        </div>
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/placeholder-1.jpg" alt="Hosszabb menetidő, több szem és egyre több kész workflow" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Szia, ma több külön szál ugyanabba az irányba mutat. Az új OpenAI live modell már natív videóval beszélget, nem csak képkockákkal. Emellett több helyen is az derül ki, hogy a használható előny most nem egyetlen benchmarkból jön, hanem abból, hogy a modell tovább bírja a munkát, több bemenetet kezel egyszerre, és van köré kész workflow.</p>
+<h2>OpenAI GPT-Live-1.2: teljes duplex videóval került be az RSS-be</h2>
+<p>Az OpenAI pénteki RSS-bejegyzésben tette ki az `Introducing GPT-Live-1.2 with full-duplex video` oldalt. A törzs itt nem tölthető le, de már a cím alapján az látszik, hogy ez a Live-vonal következő lépcsője: nem csak hangos beszélgetésről van szó, hanem kétirányú, folyamatos videós jelenlétről is. Ez fontos különbség a sima képfeltöltéses vagy frame-alapú elemzéshez képest, mert itt a modell valós idejű környezetként kezeli a képet és a hangot.</p>
+<blockquote><p>Ha van nálad olyan workflow, ahol a modellnek nem egy screenshotot kell értelmeznie, hanem egy teljes képernyőfolyamot vagy kameraképet, ezt érdemes külön kezelni a prompt- és eszközláncban. A frame-enkénti OCR-es vagy képküldözgetős kerülők mellett most már lesz értelme külön live ágat fenntartani a gyors megfigyelésre, és külön egy lassabb, naplózó ágat a döntésekhez.</p></blockquote>
+<p>Forrás: <a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI RSS / Introducing GPT-Live-1.2 with full-duplex video</a></p>
+<h2>Meta Muse Image és Video 2: részletes prompting guide-dal jöttek, ügynökös használatra is</h2>
+<p>A Superhuman összefoglalója szerint a Meta új Muse Image és Video 2 modelljei együtt dolgoznak: az egyik karaktert vagy helyszínt generál, a másik ezt viszi át mozgóképre. A cikk külön kiemeli, hogy a Meta részletes promptleírásokat és best practice-eket is közzétett, amelyeket közvetlenül oda lehet adni egy ügynöknek. Ez a gyakorlatban többet számít, mint egy szimpla modellnév, mert nem neked kell nulláról kitapasztalni a vezérlést.</p>
+<blockquote><p>Ha képi vagy videós ágat kötsz be a saját rendszeredbe, az ilyen gyártói promptleírásokat érdemes külön fájlba vagy skillbe menteni, és nem minden futásnál újra feltalálni. Így a fő ügynök a kreatív döntést hozza, a stílus- és formátumszabályokat pedig egy fix sablon viszi.</p></blockquote>
+<p>Forrás: <a href="https://www.superhuman.ai/p/meta-jumps-back-to-the-frontier-with-new-image-video-models">Superhuman / Meta jumps back to the frontier with new image &amp; video models</a></p>
+<h2>Physical Intelligence π1: a hosszabb robotfeladat lett a fő állítás</h2>
+<p>A The Rundown külön cikkben ír a Physical Intelligence π1 modelljéről. A cég szerint a modell természetes nyelvű utasításból tervez, mozgásparanccsá alakítja a feladatot, és újrapróbálkozik, ha egy lépés elakad. A saját benchmarkjukon a task horizon 6 perc 53 másodperc lett, szemben a π0.7 39 másodpercével, és a cikk szerint bizonyos háztartási feladatoknál további tréninggel akár 30 perces menetidőt is mutattak.</p>
+<p>Ez nyilván nem olyan hír, amit ma este letöltesz és futtatsz a laptopodon. Viszont jól jelzi, merre mozog az egész ügynökös mezőny: egyre kevésbé az egyszeri válasz minősége a kérdés, és egyre inkább az, hogy meddig marad egyben a feladatmenet, mennyit javít magán futás közben, és hogyan kezeli a hibákat.</p>
+<p>Forrás: <a href="https://www.therundown.ai/news/physical-intelligence-pi1-robot-model">The Rundown / Physical Intelligence unveils π1 for longer robot jobs</a></p>
+<h2>Kodiak: tényleges, sofőr nélküli IKEA-fuvar indult Texasban</h2>
+<p>A Kodiak december 5-én megtette az első sofőr nélküli IKEA-szállítást, majd december 14-én ezt hivatalosan is bejelentette. A Dallas és Houston közti, 219 mérföldes útvonalon jelenleg napi egy éjszakai járat fut ember nélkül a fülkében. A cég szerint ezt négy évnyi előkészítés, közel 1400 felügyelt fuvar és több mint 800 ezer mérföldnyi felügyelt közúti tapasztalat előzte meg.</p>
+<p>Ez azért érdekes itt, mert jól látszik a mintázat: a működő agentic rendszer nem attól lesz komoly, hogy demóban végigcsinál valamit, hanem attól, hogy nagyon szűk környezetben, sok előzetes validációval, valódi ütemezés szerint fut. Ugyanez a különbség a saját gépen futó ügynök és a ténylegesen rábízható ügynök között is.</p>
+<p>Forrás: <a href="https://www.therundown.ai/news/kodiak-driverless-ikea-deliveries-fleet-growth">The Rundown / Kodiak launches driverless IKEA deliveries with a single truck</a></p>
+<h2>OpenAI Intelligent UI: új bejegyzés került ki a ChatGPT felületének belső logikájáról</h2>
+<p>Az OpenAI RSS-ben megjelent a `How we built Intelligent UI in ChatGPT` oldal is. A teljes szöveg itt sem tölthető le, de önmagában az, hogy külön technikai posztot kapott az Intelligent UI, jelzi, hogy a felhasználói felületet már nem csak chatablakként kezelik, hanem olyan rétegként, amely a modell működését is szervezi. Ez közvetlenül kapcsolódik ahhoz, hogy az újabb rendszerek hosszú futás, állapotkezelés és köztes eredmények mentén dolgoznak.</p>
+<p>A tanulság helyben is ugyanaz: ha a saját ügynököd mellé csak egy terminált hagysz, hamar plafont érsz. A tartós munkákhoz állapotjelzés, ellenőrizhető köztes lépések és jól elkülönített nézetek kellenek, még akkor is, ha ezt egyelőre saját dashboarddal vagy lognézettel oldod meg.</p>
+<p>Forrás: <a href="https://openai.com/index/how-we-built-intelligent-ui">OpenAI RSS / How we built Intelligent UI in ChatGPT</a></p>
+<h2>DAW + AI: egy friss videóban Astra 6.3-at kötnek Ableton Live-hoz</h2>
+<p>A heti DAW + AI anyagból most ez az egy tétel érdemes a helyre: a virgogarfield videója azt mutatja meg, hogyan kötötte össze GPT-6.3 Astrát az Ableton Live-val. A cím alapján ez már nem csak általános beszéd az AI-zene jövőjéről, hanem konkrét DAW-vezérlési kísérlet egy olyan modellel, amely natív audioértést is kapott az utóbbi napokban.</p>
+<p>Ami ebből most fontos: az audioértés önmagában még nem DAW-integráció, de ha a modell hall, tud utasításokat követni és van hídja a munkakörnyezet felé, akkor a következő hónapokban egyre több ilyen félig produceri, félig ügynökös setup fog megjelenni.</p>
+<p>Forrás: <a href="https://youtu.be/a4yG7KvcElE">YouTube / I Connected GPT-6.3 Astra to Ableton Live</a></p>
+<h2>RepoCheck</h2>
+<p>A mai anyagban nem volt kitöltött RepoCheck tényblokk, ezért ezt a részt most kihagyom.</p>
+<h2>PulseCheck: mi megy most az X-en és a Redditen</h2>
+<p>A mai válogatás közös szála, hogy a helyben futó modellek és ügynökök körül most egyszerre pörög a hatékonyabb futtatás, a többügynökös munka és a generatív médiás workflow.</p>
+<p><strong>@AravSrinivas</strong> -- A Perplexity szerint a Slack egyre inkább közös munkatér emberek és ügynökök között: ez annak érdekes, aki nem külön chatablakokban, hanem csatornákba kötve akar feladatokat futtatni és követni.<br>Forrás: <a href="https://x.com/AravSrinivas/status/2134103373896876393">@AravSrinivas</a></p>
+<p><strong>@AravSrinivas</strong> -- A 200 ezer létrehozott Teammate és 2 millió automatizálás azt mutatja, hogy az állandó szerepkörre beállított ügynökök már nem demók, hanem napi munkafolyamatok részei.<br>Forrás: <a href="https://x.com/AravSrinivas/status/2134008238320283663">@AravSrinivas</a></p>
+<p><strong>@OfficialLoganK</strong> -- Új Gemini Helium modell érkezett Hydrogen árszinten, ami azért számít, mert ugyanabból a költségkeretből lehet erősebb modellt tenni helyi vagy hibrid agent pipeline mögé.<br>Forrás: <a href="https://x.com/OfficialLoganK/status/2133964666783367649">@OfficialLoganK</a></p>
+<p><strong>@itsPaulAi</strong> -- Egy bemutató szerint a helyben futó modell webes kereséssel összekötve sokkal kevesebbet hallucinál és kisebb kontextussal is használható, ami praktikus irány a gyengébb gépen futó ügynököknél.<br>Forrás: <a href="https://x.com/itsPaulAi/status/2133992189394882893">@itsPaulAi</a></p>
+<p><strong>@AIHighlight</strong> -- Az Alibaba HappyWan egyetlen promptból 45 másodperces, több snittes reklámot rakott össze konzisztens szereplőkkel, ami a hosszabb videós generálásnál fontos előrelépés.<br>Forrás: <a href="https://x.com/AIHighlight/status/2133546755266388192">@AIHighlight</a></p>
+<p><strong>r/LocalLLM</strong> -- Egy tisztán Rust alapú GGUF motor Vulkanon, HIP-en és CPU-n futtat Qwen modellt meglepően gyorsan egy 12 GB-os AMD kártyán, ami jó jel annak, aki zárt futtatók helyett saját inference stacket akar. (36 pont, 13 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLM/comments/1yn2om7/i_built_a_purerust_gguf_inference_engine/">r/LocalLLM</a></p>
+<p><strong>r/OpenSourceeAI</strong> -- A KV cache offloadról szóló poszt azt emeli ki, hogy a memória-szűk keresztmetszet megkerülése Flash és 3 bites kvantálás mellett is sokat számíthat, vagyis nagyobb kontextus férhet bele helyi gépen is. (2 pont, 1 komment)<br>Forrás: <a href="https://www.reddit.com/r/OpenSourceeAI/comments/1ymyruq/kv_cache_offload_breaks_the_hbm_bottleneck_across/">r/OpenSourceeAI</a></p>
+<p><strong>r/LocalLLaMA</strong> -- A Chiseled modellek tokenhatékony sorozatként vannak pozicionálva, ami annak lehet hasznos, aki hosszabb agent loopokat vagy sok párhuzamos hívást akar olcsóbban futtatni. (93 pont, 17 komment)<br>Forrás: <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yms5h4/chiseled_models_publishing_tokenefficient_model/">r/LocalLLaMA</a></p>
+<p><strong>r/comfyui</strong> -- Egy konkrét Minimax H3 workflow mutatja be, hogyan lehet Google Earth anyagból helyszínreferenciát építeni képgeneráláshoz, vagyis kevesebb próbálkozással lehet használható location shotokat összerakni. (33 pont, 1 komment)<br>Forrás: <a href="https://www.reddit.com/r/comfyui/comments/1ymqh6u/minimax_h3_image_workflow_how_i_use_google_earth/">r/comfyui</a></p>
+<p><strong>r/StableDiffusion</strong> -- A MOSSFET mint MOSS-image VAE csere azért érdekes, mert a képi kimenet minőségét és karakterét lehet vele finomhangolni anélkül, hogy az egész workflow-t újra kellene építeni. (114 pont, 40 komment)<br>Forrás: <a href="https://www.reddit.com/r/StableDiffusion/comments/1ymopxi/mossfet_vae_replacement_for_mossimage/">r/StableDiffusion</a></p>
+<h2>Mélymerülés</h2>
+<p>Ma hosszabb írás is készült: <strong>A hosszú futás lett az új választóvonal az ügynököknél</strong>. A mai hírekből az látszik, hogy az igazi különbség már nem a demóban, hanem a menetidőben, a felületben és a köré rakott workflow-ban van.</p>
+<p><a href="https://mxndr.com/the-daily-report/reports/2026-12-20-deepdive.html">Elolvasom</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-20";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>
