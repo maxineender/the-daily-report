@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fékek, alkotóeszközök és új ügynökös felületek — LocalAgent Digest</title>
+  <meta name="description" content="Ma több irányból is ugyanaz látszik: a modellek köré most már munkakorlátot, új kezelőfelületet és konkrét alkotói workflow-t építenek.">
+  <link rel="stylesheet" href="../assets/style.css?v=4b6fbf10">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../index.html" class="brand-logo" id="header-brand-logo"><img src="../assets/logo-header.jpg" alt="LocalAgent Digest" class="brand-logo-img"></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="article-container">
+      <a href="../index.html" class="back-btn" id="btn-back-home">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Vissza a főoldalra
+      </a>
+
+      <article>
+        <header class="article-header">
+          <div class="article-date-hud">// NODE: REPORT_DATA // PUBLISHED: 2026-12-22</div>
+          <h1 class="article-title">Fékek, alkotóeszközök és új ügynökös felületek</h1>
+          <div class="article-sub">Ma több irányból is ugyanaz látszik: a modellek köré most már munkakorlátot, új kezelőfelületet és konkrét alkotói workflow-t építenek.</div>
+          <button id="share-btn" class="share-button" style="display:inline-flex;align-items:center;gap:8px;background:var(--panel-border);color:var(--text-main);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-family:var(--font-mono);font-size:0.85rem;margin-bottom:20px;transition:var(--transition);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            Megosztás
+          </button>
+        </header>
+
+        <div class="listen-bar" data-audio="../assets/audio/2026-12-22.mp3">
+          <button class="listen-play" type="button" aria-label="Cikk felolvasasa">
+            <svg class="listen-icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+            <svg class="listen-icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+          </button>
+          <div class="listen-body">
+            <div class="listen-label">Meghallgatom</div>
+            <div class="listen-progress"><div class="listen-progress-fill"></div></div>
+          </div>
+          <div class="listen-time">--:--</div>
+          <button class="listen-speed" type="button" aria-label="Lejatszasi sebesseg">1x</button>
+          <audio class="listen-audio" preload="metadata" src="../assets/audio/2026-12-22.mp3"></audio>
+        </div>
+
+        
+        <div class="article-hero-img-wrap">
+          <img src="../assets/placeholder-1.jpg" alt="Fékek, alkotóeszközök és új ügynökös felületek" class="article-hero-img">
+        </div>
+
+        <div class="article-content">
+          <p>Szia! Ma az a fő sztori, hogy az Anthropic 14 napos belső sebességkorlátot próbált ki önfejlesztő AI-munkára. Emellett több olyan anyag is befutott, ahol az érdekes rész már nem maga a modell, hanem hogy milyen felületet, munkateret vagy workflow-t kap köré. Ez neked akkor számít, amikor a saját gépeden futó ügynököt valós eszközökhöz, projektekhez és hosszú feladatokhoz kötöd.</p>
+<h2>Earendil Pi Roam: közös térbe teszi az ügynökök építését és futtatását</h2>
+<p>A TechCrunch szerint az Earendil, amely a Pi nevű nyílt AI model harness fejlesztője, 25 millió dolláros seed kört vont be, és kiadta a Pi Roamot. A leírás alapján ez egy megosztott tér ügynökök építésére, megosztására és futtatására. A fontos rész itt nem a finanszírozás, hanem az, hogy a Pi köré egy agentic operating system jellegű réteg épül, ahol a modellek és a futtatási környezet már nem különálló barkácsdarabok.</p>
+<blockquote><p>Ha eddig külön repo, külön promptfájl és külön indítószkript tartotta össze a munkáidat, figyeld az ilyen rendszereket mint referenciát: a saját stackben is érdemes szétválasztani a modellt, a toolkészletet és a megosztható agent-profilt. Ettől könnyebb lesz ugyanazt a feladatot több gépen vagy több modelllel újrafuttatni.</p></blockquote>
+<p>Forrás: <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">TechCrunch / Earendil releases Pi Roam, an open-source agentic operating system</a></p>
+<h2>Anthropic: 14 napos sebességkorlátot próbáltak ki AI önfejlesztésre</h2>
+<p>Az Anthropic új posztban írta meg, hogy egy friss belső frontier modellt 14 napig lehetett biztonsági és egyéb munkára használni, de nem lehetett vele még erősebb modelleket építeni. A cég ezt kísérleti speed limitként írja le, és azt mondja, a tapasztalatokat más laborokkal és döntéshozókkal is megosztják. Ez azért érdekes, mert itt már nem általános safety-elvekről van szó, hanem konkrét működési szabályról: mit tehet egy modell, és mit nem, ugyanazon szervezeten belül.</p>
+<p>Forrás: <a href="https://www.anthropic.com/news/piloting-a-speed-limit">Anthropic / Piloting a speed limit</a></p>
+<h2>Anthropic részletesebben is kirakta, hogyan igazítja és méri a modelleket</h2>
+<p>Az Anthropic tegnap technikai áttekintőket is publikált arról, hogyan tréningezi a modellek alignmentjét, és hogyan méri ennek hatását. A sitemap szerint ehhez több új oldal is kikerült egyszerre, köztük az <a href="https://www.anthropic.com/research/aligning-claude">Aligning Claude</a>, az <a href="https://www.anthropic.com/news/updating-claudes-constitution">Updating Claude’s Constitution</a> és a <a href="https://www.anthropic.com/constitution/v1">Constitution v1</a>. Ez együtt már nem egyszerű blogkör, hanem dokumentált policy-réteg: tréningmódszer, értékelés és szabálykészlet külön URL-eken.</p>
+<blockquote><p>Ha rendszerprompttal, szabályfájllal vagy lokális guardraillel dolgozol, érdemes ezt a háromszintű bontást átvenni: külön legyen a szabályszöveg, külön a módosítási napló, és külön az értékelés. Ettől egy rossz viselkedésnél vissza lehet fejteni, hogy a prompt, a policy vagy a kiértékelés hibázott.</p></blockquote>
+<p>Forrás: <a href="https://www.anthropic.com/research/aligning-claude">Anthropic / Aligning Claude</a></p>
+<h2>OpenAI Voyager: új oldal került ki, de a részletek még zártak</h2>
+<p>Az OpenAI RSS-ben tegnap megjelent az Introducing OpenAI Voyager bejegyzés. A tartalom törzse most nem tölthető le botvédelem miatt, így egyelőre csak annyit lehet biztosan állítani, hogy új, külön néven kiemelt termék vagy rendszeroldal került ki 2026-12-21-én. Mivel nincs hozzá elérhető részletes leírás a kapott anyagban, ennél többet most nem érdemes ráolvasni.</p>
+<p>Forrás: <a href="https://openai.com/index/voyager">OpenAI RSS / Introducing OpenAI Voyager</a></p>
+<h2>OpenAI GPT-6.2 Cyber: új cyber-kritikus modellcsalád jelent meg a sitemapban és az RSS-ben</h2>
+<p>Az OpenAI RSS-e és sitemapja alapján új oldal jött ki GPT-6.2 Cyber címmel, cyber-critical modellekre és a Daybreak nevű környezetre utalva. A törzs itt sem tölthető le a kapott anyagból, ezért a biztos állítás az, hogy új, külön cyber fókuszú modellbejelentés történt december 21-22. között. Ez azért figyelemre méltó, mert a külön név és külön landing page általában elkülönített hozzáférést, policy-t vagy használati módot jelent.</p>
+<p>Forrás: <a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI RSS / Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</a></p>
+<h2>Google Analytics Ask Advisor most már Trends-adatot is ránt a chatbe</h2>
+<p>A Google újította az Ask Advisort a Google Analyticsben: most már közvetlenül be tudja húzni a Google Trends keresleti adatait a chatbe. A példák alapján meg lehet kérdezni, hogy egy organikus forgalomesés mögött saját oldalprobléma vagy teljes piaci érdeklődéscsökkenés áll-e, illetve mik az iparág 30 napos emelkedő keresései. Ez első ránézésre marketinges hír, de valójában egy tipikus minta arra, hogyan lesz egy agentes chatből több forrásból dolgozó elemzőfelület.</p>
+<blockquote><p>Ha saját elemző ügynököt raksz össze, ez jó minta a tool routinghoz: ne csak egy adatforrást adj neki, hanem külön trend-, log- és saját projektadatot. A hasznos válasz sokszor nem abból jön, hogy többet "gondolkodik", hanem abból, hogy két eltérő idősorhoz egyszerre hozzáfér.</p></blockquote>
+<p>Forrás: <a href="https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/">Google Blog / Spot market shifts faster with Google Trends in Ask Advisor</a></p>
+<h2>DAW + AI: Suno Studio 2.1 már videót is fogad a timeline-on, és gyors actionöket ad a gyakori AI-lépésekhez</h2>
+<p>A Suno új videóban mutatta be a Studio 2.1-et. Az újdonságok közt van a Vocal Tune, az Actions menü és a videósávok importja közvetlenül a timeline-ra. A demó alapján az Actions gyorsgombokként hozzák elő a gyakori műveleteket, például create audio, cover audio vagy convert to MIDI, a videósáv pedig arra jó, hogy ugyanott vágd a képet és illeszd rá a zenét, ahol az AI-hanganyaggal dolgozol. Ez azért érdekes, mert a böngészős AI-zenélés kezd DAW-szerű szerkesztővé válni, nem csak promptdoboz marad.</p>
+<blockquote><p>Ha videóra zenélsz vagy shortokat vágsz, az ilyen timeline-os megoldás akkor hasznos, ha a generálást már ritkábban akarod újraindítani, és inkább kézzel igazítanád a ritmust, a belépéseket és a MIDI-re konvertált részeket. Ilyenkor a gyors actionök többet érnek, mint még egy új modell.</p></blockquote>
+<p>Forrás: <a href="https://youtu.be/_5H4isqRB64">YouTube / Introducing Suno Studio 2.1 | Vocal Tune, Actions &amp; Video Tracks</a></p>
+<h2>OpenAI új játékfejlesztős oldalt tett ki az RSS-be</h2>
+<p>A The next generation of game development című új OpenAI-oldal szintén megjelent az RSS-ben december 21-én. A kapott anyagból a teljes szöveg itt sem tölthető le, ezért csak a publikáció ténye biztos. Ettől még ez érdekes jel: az ügynökös fejlesztés már nem csak általános "code assistant" szinten jelenik meg, hanem külön játékfejlesztős keretezésben.</p>
+<p>Forrás: <a href="https://openai.com/index/next-generation-game-development">OpenAI RSS / The next generation of game development</a></p>
+<h2>RepoCheck</h2>
+<p><strong><a href="https://github.com/jasrasr/website">jasrasr/website</a></strong> - A README szerint ez egy vegyes HTML, CSS, JS, PHP és JSON scriptgyűjtemény, vagyis nem egy külön AI-eszköz, hanem egy általános személyes kódtár és projektindex. Licenc nincs megadva, ami gyakorlatban azt jelenti, hogy alapértelmezés szerint nem szabadon felhasználható. A repó 2025-02-14-én jött létre, az utolsó push 2026-12-22-én volt, csillaga nincs, open issue sincs. Nem fork. A README változásnaplója alapján főleg dokumentációs, indexelési és kisebb saját projektkarbantartási munka folyik benne, ezért ez inkább személyes webes gyűjtőrepo, mint kész, újrahasznosítható AI-építőkocka.</p>
+<h2>PulseCheck: mi megy most az X-en és a Redditen</h2>
+<p>A mai válogatás fő szála, hogy az AI egyre inkább kész munkafolyamatokat és teljes build-rendszereket visz el, nem csak egy-egy külön feladatot.</p>
+<p><strong>@sama</strong> -- OpenAI most már nyíltan a kriptográfiai közösség felé is pozicionálja az AI-t, ami annak érdekes, aki saját gépen futtat elemző vagy biztonsági ügynököket, mert ez a terület hamarabb kaphat új evalokat, toolokat és specializált modelleket.<br>Forrás: <a href="https://x.com/sama/status/2135179055028662577">@sama</a></p>
+<p><strong>@gdb</strong> -- Altman mellett Greg Brockman is azt tolja, hogy a legerősebb belső modellek már tudományos és termékfejlesztési munkára vannak kihegyezve, ami arra utal, hogy a következő hullám nem chat, hanem hosszabb ciklusú kutató és builder agent lesz.<br>Forrás: <a href="https://x.com/gdb/status/2135039666764259504">@gdb</a></p>
+<p><strong>@gdb</strong> -- Brockman külön kiemeli a játékfejlesztést mint belépési pontot, ami annak hasznos jelzés, aki helyben futtatott kódoló és asset-generáló ügynökökből akar gyors prototípus-láncot összerakni.<br>Forrás: <a href="https://x.com/gdb/status/2135078885977133080">@gdb</a></p>
+<p><strong>@AravSrinivas</strong> -- A Perplexity Computer demója azért érdekes, mert több ügynök összehangolt munkájából raktak össze böngészőben futó játékot fizikával, terepgenerálással és mozgásreferenciákkal: ez már tényleges agentic pipeline, nem egyszeri prompt.<br>Forrás: <a href="https://x.com/AravSrinivas/status/2134703724790702179">@AravSrinivas</a></p>
+<p><strong>@futurepedia_io</strong> -- Anthropic frissítette a Claude modelleket és mellé 3D-s build funkciót is említ, ami a helyi workflow-kban főleg úgy lehet érdekes, ha a tervezést Claude-ra bírod, a generált assetet vagy kódot pedig saját toolchainnel viszed tovább.<br>Forrás: <a href="https://x.com/futurepedia_io/status/2135220259066118297">@futurepedia_io</a></p>
+<p><strong>r/reddit</strong> -- Ma nincs Reddit-tétel, mert a lekérés elszállt, így ebből a forrásból nem kaptam használható posztot a válogatáshoz. (0 pont, 0 komment)<br>Forrás: <a href="https://reddit.com">r/reddit</a></p>
+<p><strong>r/reddit</strong> -- Ma nincs Reddit-tétel, mert a lekérés elszállt, így ebből a forrásból nem kaptam használható posztot a válogatáshoz. (0 pont, 0 komment)<br>Forrás: <a href="https://reddit.com">r/reddit</a></p>
+<p><strong>r/reddit</strong> -- Ma nincs Reddit-tétel, mert a lekérés elszállt, így ebből a forrásból nem kaptam használható posztot a válogatáshoz. (0 pont, 0 komment)<br>Forrás: <a href="https://reddit.com">r/reddit</a></p>
+<p><strong>r/reddit</strong> -- Ma nincs Reddit-tétel, mert a lekérés elszállt, így ebből a forrásból nem kaptam használható posztot a válogatáshoz. (0 pont, 0 komment)<br>Forrás: <a href="https://reddit.com">r/reddit</a></p>
+<p><strong>r/reddit</strong> -- Ma nincs Reddit-tétel, mert a lekérés elszállt, így ebből a forrásból nem kaptam használható posztot a válogatáshoz. (0 pont, 0 komment)<br>Forrás: <a href="https://reddit.com">r/reddit</a></p>
+<h2>Mélymerülés</h2>
+<p>Ma hosszabb írás is készült: <strong>Mit tanulhatsz az Antigravity-videóból akkor is, ha nem videókat akarsz gyártani</strong>. A lényeg nem a 16 stílus, hanem az, hogyan áll össze egy helyi ügynökös munkafolyamat eszközökkel, skillfájlokkal és ellenőrzésekkel.</p>
+<p><a href="https://mxndr.com/the-daily-report/reports/2026-12-22-deepdive.html">Elolvasom</a></p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <p>// END OF DATA TRANSMISSION // NODE: LOCALAGENT //</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const bar = document.querySelector('.listen-bar');
+      if (!bar) return;
+      const audio = bar.querySelector('.listen-audio');
+      const playBtn = bar.querySelector('.listen-play');
+      const iconPlay = bar.querySelector('.listen-icon-play');
+      const iconPause = bar.querySelector('.listen-icon-pause');
+      const fill = bar.querySelector('.listen-progress-fill');
+      const track = bar.querySelector('.listen-progress');
+      const time = bar.querySelector('.listen-time');
+      const speedBtn = bar.querySelector('.listen-speed');
+      const speeds = [1, 1.25, 1.5, 0.75];
+      let speedIdx = 0;
+      const fmt = s => (isFinite(s) ? Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0') : '--:--');
+      const showTime = () => { time.textContent = audio.currentTime > 0 ? fmt(audio.currentTime) + ' / ' + fmt(audio.duration) : fmt(audio.duration); };
+      audio.addEventListener('loadedmetadata', showTime);
+      audio.addEventListener('timeupdate', function () {
+        if (audio.duration) fill.style.width = (audio.currentTime / audio.duration * 100) + '%';
+        showTime();
+      });
+      audio.addEventListener('ended', function () { iconPlay.style.display = ''; iconPause.style.display = 'none'; });
+      playBtn.addEventListener('click', function () {
+        if (audio.paused) { audio.play(); iconPlay.style.display = 'none'; iconPause.style.display = ''; }
+        else { audio.pause(); iconPlay.style.display = ''; iconPause.style.display = 'none'; }
+      });
+      track.addEventListener('click', function (e) {
+        if (!audio.duration) return;
+        const r = track.getBoundingClientRect();
+        audio.currentTime = Math.min(Math.max((e.clientX - r.left) / r.width, 0), 1) * audio.duration;
+      });
+      speedBtn.addEventListener('click', function () {
+        speedIdx = (speedIdx + 1) % speeds.length;
+        audio.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + 'x';
+      });
+      showTime();
+    })();
+
+    const searchQuery = new URLSearchParams(window.location.search).get('q')?.trim();
+    if (searchQuery) {
+      const matcher = new RegExp('(' + searchQuery.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig');
+      const content = document.querySelector('.article-content');
+      const walker = document.createTreeWalker(content, NodeFilter.SHOW_TEXT);
+      const textNodes = [];
+      let node;
+      while ((node = walker.nextNode())) textNodes.push(node);
+      const highlights = [];
+      textNodes.forEach(textNode => {
+        if (!matcher.test(textNode.nodeValue)) return;
+        matcher.lastIndex = 0;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+        textNode.nodeValue.replace(matcher, (match, _group, offset) => {
+          fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex, offset)));
+          const mark = document.createElement('mark');
+          mark.className = 'search-highlight';
+          mark.textContent = match;
+          fragment.append(mark);
+          highlights.push(mark);
+          lastIndex = offset + match.length;
+        });
+        fragment.append(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+      if (highlights[0]) highlights[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    const shareBtn = document.getElementById('share-btn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', async () => {
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: document.title, url: window.location.href });
+          } catch (err) { console.error(err); }
+        } else {
+          navigator.clipboard.writeText(window.location.href);
+          const old = shareBtn.innerHTML;
+          shareBtn.innerHTML = 'Másolva!';
+          setTimeout(() => shareBtn.innerHTML = old, 2000);
+        }
+      });
+    }
+  </script>
+  <script>
+    (function () {
+      var KEY = 'ldr-reading-v1';
+      var PAGE = "2026-12-22";
+      var MAX_ENTRIES = 400;
+
+      function readAll() {
+        try {
+          var raw = window.localStorage.getItem(KEY);
+          var data = raw ? JSON.parse(raw) : {};
+          return data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+        } catch (e) { return {}; }
+      }
+
+      function prune(data) {
+        var ids = Object.keys(data);
+        if (ids.length <= MAX_ENTRIES) return;
+        ids.sort(function (a, b) {
+          return ((data[b] && data[b].opened) || 0) - ((data[a] && data[a].opened) || 0);
+        });
+        ids.slice(MAX_ENTRIES).forEach(function (k) { delete data[k]; });
+      }
+
+      function update(changes) {
+        try {
+          var data = readAll();
+          var entry = data[PAGE] && typeof data[PAGE] === 'object' ? data[PAGE] : {};
+          for (var k in changes) entry[k] = changes[k];
+          if (typeof entry.opened !== 'number') entry.opened = Date.now();
+          data[PAGE] = entry;
+          prune(data);
+          window.localStorage.setItem(KEY, JSON.stringify(data));
+        } catch (e) { /* storage blocked or full: ignore */ }
+      }
+
+      var stored = readAll()[PAGE];
+      var savedPos = stored && typeof stored.pos === 'number' && isFinite(stored.pos)
+        ? Math.min(Math.max(stored.pos, 0), 1) : null;
+
+      update({ opened: Date.now() });
+
+      function scrollMax() {
+        var doc = document.documentElement;
+        var height = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+        return height - window.innerHeight;
+      }
+      function scrollTopNow() {
+        return window.pageYOffset || document.documentElement.scrollTop || 0;
+      }
+      function scrollRatio() {
+        var max = scrollMax();
+        if (max <= 0) return 0;
+        return Math.min(Math.max(scrollTopNow() / max, 0), 1);
+      }
+
+      var settled = false;      // restore decision made (after the load event)
+      var userScrolled = false; // reader started scrolling on their own
+      var timer = null;
+
+      function savePos() {
+        timer = null;
+        // Before the restore decision, only save if the reader is actually scrolling;
+        // otherwise an early pagehide would overwrite the saved position with 0.
+        if (!settled && !userScrolled) return;
+        update({ pos: Math.round(scrollRatio() * 10000) / 10000 });
+      }
+      function onScroll() {
+        if (!timer) timer = setTimeout(savePos, 500);
+      }
+      function flush() {
+        if (timer) clearTimeout(timer);
+        savePos();
+      }
+      function markUser() { userScrolled = true; }
+
+      var scrollKeys = ['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Spacebar', 'Home', 'End'];
+      window.addEventListener('wheel', markUser, { passive: true });
+      window.addEventListener('touchmove', markUser, { passive: true });
+      window.addEventListener('keydown', function (e) {
+        if (scrollKeys.indexOf(e.key) !== -1) markUser();
+      });
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('pagehide', flush);
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') flush();
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) update({ opened: Date.now() });
+      });
+
+      function showNote() {
+        var note = document.createElement('div');
+        note.className = 'resume-note';
+        note.setAttribute('role', 'status');
+        note.textContent = 'Ott folytatod, ahol abbahagytad';
+        document.body.appendChild(note);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { note.classList.add('is-visible'); });
+        });
+        setTimeout(function () {
+          note.classList.remove('is-visible');
+          setTimeout(function () { if (note.parentNode) note.parentNode.removeChild(note); }, 600);
+        }, 2800);
+      }
+
+      function restore() {
+        if (settled) return;
+        settled = true;
+        // Nothing worth resuming: no saved position, near the top, or already finished.
+        if (savedPos === null || savedPos < 0.05 || savedPos > 0.95) return;
+        // A #hash target or a search hit (?q=) decides the position instead.
+        if (window.location.hash && window.location.hash.length > 1) return;
+        var query = null;
+        try { query = new URLSearchParams(window.location.search).get('q'); } catch (e) {}
+        if (query && query.trim()) return;
+        // Reader (or the browser's own scroll restoration) already moved the page.
+        if (userScrolled || scrollTopNow() > 40) return;
+        var max = scrollMax();
+        if (max <= 0) return;
+        window.scrollTo(0, Math.round(savedPos * max));
+        showNote();
+      }
+
+      function afterLoad() {
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          setTimeout(restore, 0);
+        };
+        try {
+          // Web fonts can still change line heights right after load; wait briefly.
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(go, go);
+            setTimeout(go, 1000);
+            return;
+          }
+        } catch (e) {}
+        go();
+      }
+
+      if (document.readyState === 'complete') afterLoad();
+      else window.addEventListener('load', afterLoad);
+    })();
+  </script>
+</body>
+</html>
